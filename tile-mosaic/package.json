@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ranma-tile-mosaic",
+  "version": "0.1.0",
+  "description": "Paint a 4\u00d74 decorative mosaic in a selected color with rotational symmetry; undo a complete operation.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "tile-mosaic.css",
+    "tile-mosaic.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ranma-half-fan-ui.git",
+    "directory": "tile-mosaic"
+  }
+}
