@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ranma-household-points",
+  "version": "0.1.0",
+  "description": "Allocate fictional household points to three categories, prevent overspending, and undo a whole allocation.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "household-points.css",
+    "household-points.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ranma-half-fan-ui.git",
+    "directory": "household-points"
+  }
+}
