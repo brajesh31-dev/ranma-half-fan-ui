@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ranma-tea-room-layout",
+  "version": "0.1.0",
+  "description": "Place decorative tea-room cups and paper tokens on a six-slot tray and rotate the full layout without losing pieces.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "tea-room-layout.css",
+    "tea-room-layout.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ranma-half-fan-ui.git",
+    "directory": "tea-room-layout"
+  }
+}
