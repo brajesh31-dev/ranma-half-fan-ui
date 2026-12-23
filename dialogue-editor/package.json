@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ranma-dialogue-editor",
+  "version": "0.1.0",
+  "description": "Write two lines of harmless fictional dialogue, swap the speakers, adjust bubble shape, and export the exact screenplay.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "dialogue-editor.css",
+    "dialogue-editor.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ranma-half-fan-ui.git",
+    "directory": "dialogue-editor"
+  }
+}
