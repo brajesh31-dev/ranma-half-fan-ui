@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ranma-chore-rota",
+  "version": "0.1.0",
+  "description": "Rotate assignments among fictional household members without duplicate tasks; undo the rotation or mark individual tasks complete.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "chore-rota.css",
+    "chore-rota.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ranma-half-fan-ui.git",
+    "directory": "chore-rota"
+  }
+}
