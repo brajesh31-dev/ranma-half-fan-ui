@@ -1,6 +1,6 @@
 # Ranma ½ (2024) – Unofficial Fan UI
 
-25 independent functional dojo life and school-life instruments. Inspired by Ranma ½ Season 2, ranked #1 on the [December 20 Anime Trending chart](https://www.animetrending.com/charts/top-anime/2026-12-20/). This is a fan project, not an official product. All anime IP rights remain with their owners. MIT covers original software only and not anime IP or fan artwork. Original generated unofficial illustrations; no official frames, logos or copied manga. Fictional local records; not martial-arts or medical advice.
+25 independent functional dojo life and school-life instruments. Inspired by Ranma ½ Season 3, ranked #1 on the [December 20 Anime Trending chart](https://www.animetrending.com/charts/top-anime/2026-12-20/). This is a fan project, not an official product. All anime IP rights remain with their owners. MIT covers original software only and not anime IP or fan artwork. Original generated unofficial illustrations; no official frames, logos or copied manga. Fictional local records; not martial-arts or medical advice.
 
 Open index.html in a browser using a local static server. Each component also works directly from its folder without a network or package dependencies.
 
