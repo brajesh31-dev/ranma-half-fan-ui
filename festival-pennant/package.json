@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ranma-festival-pennant",
+  "version": "0.1.0",
+  "description": "Design a row of fictional festival pennants, vary accent color and number of flags, and download the actual vector artwork.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "festival-pennant.css",
+    "festival-pennant.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ranma-half-fan-ui.git",
+    "directory": "festival-pennant"
+  }
+}
