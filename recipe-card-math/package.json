@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ranma-recipe-card-math",
+  "version": "0.1.0",
+  "description": "Scale fictional paper recipe ingredient quantities proportionally by serving count and export the calculated model.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "recipe-card-math.css",
+    "recipe-card-math.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ranma-half-fan-ui.git",
+    "directory": "recipe-card-math"
+  }
+}
