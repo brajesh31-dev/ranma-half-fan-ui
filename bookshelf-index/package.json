@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ranma-bookshelf-index",
+  "version": "0.1.0",
+  "description": "Browse fictional school books with a title filter and actual page-count sorting; mark a book as checked out or returned.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "bookshelf-index.css",
+    "bookshelf-index.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ranma-half-fan-ui.git",
+    "directory": "bookshelf-index"
+  }
+}
