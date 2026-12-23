@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ranma-tabletop-score",
+  "version": "0.1.0",
+  "description": "Keep reversible score for a fictional tabletop game, with a seven-point win condition and an actual event log.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "tabletop-score.css",
+    "tabletop-score.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ranma-half-fan-ui.git",
+    "directory": "tabletop-score"
+  }
+}
