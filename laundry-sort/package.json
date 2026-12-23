@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ranma-laundry-sort",
+  "version": "0.1.0",
+  "description": "Sort fictional fabric tags into matching baskets, report correct placements, and restore the sample.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "laundry-sort.css",
+    "laundry-sort.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ranma-half-fan-ui.git",
+    "directory": "laundry-sort"
+  }
+}
