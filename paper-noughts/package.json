@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ranma-paper-noughts",
+  "version": "0.1.0",
+  "description": "Play two-player local tic-tac-toe on a paper board with winning-line detection, draw recognition and undo.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "paper-noughts.css",
+    "paper-noughts.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ranma-half-fan-ui.git",
+    "directory": "paper-noughts"
+  }
+}
