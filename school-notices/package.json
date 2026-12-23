@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ranma-school-notices",
+  "version": "0.1.0",
+  "description": "Create fictional school notices with category filtering and actual priority pinning, removing items with undo.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "school-notices.css",
+    "school-notices.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ranma-half-fan-ui.git",
+    "directory": "school-notices"
+  }
+}
