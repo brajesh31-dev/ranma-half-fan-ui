@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ranma-paper-fan",
+  "version": "0.1.0",
+  "description": "Open a decorative paper fan in a geometric model, changing the angle and number of ribs; export the actual SVG.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "paper-fan.css",
+    "paper-fan.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ranma-half-fan-ui.git",
+    "directory": "paper-fan"
+  }
+}
