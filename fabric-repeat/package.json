@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ranma-fabric-repeat",
+  "version": "0.1.0",
+  "description": "Draw a repeating fabric motif using shape, spacing and rotation, and export the precise pattern SVG.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "fabric-repeat.css",
+    "fabric-repeat.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ranma-half-fan-ui.git",
+    "directory": "fabric-repeat"
+  }
+}
