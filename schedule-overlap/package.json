@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ranma-schedule-overlap",
+  "version": "0.1.0",
+  "description": "Check a fictional appointment range against existing activities and display genuine overlap intervals.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "schedule-overlap.css",
+    "schedule-overlap.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ranma-half-fan-ui.git",
+    "directory": "schedule-overlap"
+  }
+}
