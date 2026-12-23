@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ranma-avatar-switch",
+  "version": "0.1.0",
+  "description": "Switch between two fully clothed fictional cartoon color avatars and customize their accessory tone with reversible changes.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "avatar-switch.css",
+    "avatar-switch.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ranma-half-fan-ui.git",
+    "directory": "avatar-switch"
+  }
+}
