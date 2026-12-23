@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ranma-umbrella-canopy",
+  "version": "0.1.0",
+  "description": "Alter a decorative umbrella diagram using canopy segments and alternating colors; export the exact design.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "umbrella-canopy.css",
+    "umbrella-canopy.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ranma-half-fan-ui.git",
+    "directory": "umbrella-canopy"
+  }
+}
