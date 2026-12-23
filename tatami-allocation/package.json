@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ranma-tatami-allocation",
+  "version": "0.1.0",
+  "description": "Allocate fictional paper room tags to two rooms within their individual capacity limits; move tags reversibly.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "tatami-allocation.css",
+    "tatami-allocation.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ranma-half-fan-ui.git",
+    "directory": "tatami-allocation"
+  }
+}
