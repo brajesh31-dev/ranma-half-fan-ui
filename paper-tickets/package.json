@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ranma-paper-tickets",
+  "version": "0.1.0",
+  "description": "Generate a personalized fictional train souvenir ticket from selected departure, destination and date; export the actual SVG.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "paper-tickets.css",
+    "paper-tickets.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ranma-half-fan-ui.git",
+    "directory": "paper-tickets"
+  }
+}
