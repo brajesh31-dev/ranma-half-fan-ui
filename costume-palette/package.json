@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ranma-costume-palette",
+  "version": "0.1.0",
+  "description": "Set two garment colors on an original model, compare color values and download the actual SVG design.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "costume-palette.css",
+    "costume-palette.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ranma-half-fan-ui.git",
+    "directory": "costume-palette"
+  }
+}
