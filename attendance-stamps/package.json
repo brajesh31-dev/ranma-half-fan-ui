@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ranma-attendance-stamps",
+  "version": "0.1.0",
+  "description": "Mark fictional club attendance with reversible present, absent and unmarked stamps and export the record.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "attendance-stamps.css",
+    "attendance-stamps.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ranma-half-fan-ui.git",
+    "directory": "attendance-stamps"
+  }
+}
