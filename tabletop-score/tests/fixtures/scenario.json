@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "component": "tabletop-score",
+  "scenario": "Source-specific Tabletop Score native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 POINTS"
+    },
+    {
+      "kind": "text",
+      "selector": "#a",
+      "expected": "0"
+    },
+    {
+      "kind": "text",
+      "selector": "#b",
+      "expected": "0"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#ranma"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 POINTS"
+        },
+        {
+          "kind": "text",
+          "selector": "#a",
+          "expected": "1"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#akane"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 POINTS"
+        },
+        {
+          "kind": "text",
+          "selector": "#b",
+          "expected": "1"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 POINTS"
+        },
+        {
+          "kind": "text",
+          "selector": "#b",
+          "expected": "0"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 POINTS"
+        },
+        {
+          "kind": "text",
+          "selector": "#a",
+          "expected": "0"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#undo",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#ranma"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#a",
+          "expected": "1"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 POINTS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#ranma"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#a",
+          "expected": "2"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 POINTS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#ranma"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#a",
+          "expected": "3"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 POINTS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#ranma"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#a",
+          "expected": "4"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 POINTS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#ranma"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#a",
+          "expected": "5"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "5 POINTS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#ranma"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#a",
+          "expected": "6"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "6 POINTS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#ranma"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#a",
+          "expected": "7"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#ranma",
+          "expected": true
+        },
+        {
+          "kind": "disabled",
+          "selector": "#akane",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#a",
+          "expected": "6"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#ranma",
+          "expected": false
+        },
+        {
+          "kind": "disabled",
+          "selector": "#akane",
+          "expected": false
+        }
+      ]
+    }
+  ]
+}
