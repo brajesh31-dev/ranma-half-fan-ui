@@ -1,0 +1,66 @@
+{
+  "component": "household-diary",
+  "baseline": "f1608eea940c4df55ce912cc58bdebd4fe546303",
+  "package": "@brajesh31-dev/ranma-household-diary",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "title": {
+      "tag": "input",
+      "attributes": {
+        "maxlength": "40",
+        "value": "A quiet afternoon"
+      }
+    },
+    "body": {
+      "tag": "textarea",
+      "attributes": {
+        "rows": "3",
+        "maxlength": "300"
+      }
+    },
+    "save": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "export": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "entries": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "title": "read trimmed neutral heading",
+    "body": "read trimmed neutral text",
+    "save": "click: create or update currently editing ID",
+    "undo": "click: restore latest removed record",
+    "export": "click: existing local JSON request"
+  },
+  "runtime": "household-diary.js",
+  "illustration": "assets/household-diary.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
