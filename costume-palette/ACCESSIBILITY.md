@@ -1,0 +1,14 @@
+# Accessibility: Costume Palette
+
+Labelled color inputs and independent textual hex pair, Swap native button; color differences not sole cue.
+
+| Selector | Native element | Markup constraints |
+|---|---|---|
+| `#cloth` | `HTMLInputElement` | type=color |
+| `#edge` | `HTMLInputElement` | type=color |
+| `#swap` | `HTMLButtonElement` |  |
+| `#export` | `HTMLButtonElement` |  |
+
+Native keyboard semantics apply; summary separate from status and not necessarily automatically announced. Review focus after redraw, readable label/outputs, 930/390/320 CSS pixels, zoom and reduced motion. Review criteria are not full compliance certification.
+
+[Markup](index.html) · [CSS](costume-palette.css) · [Testing](TESTING.md)
