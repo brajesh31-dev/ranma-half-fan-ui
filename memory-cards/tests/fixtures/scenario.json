@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "component": "memory-cards",
+  "sourceSha256": "cecf16a23071a55a43111307e1e720bc784f5edeb122684c2f21ac58359e3156",
+  "scenario": "Eight fixed symbol-word cards, second distinct reveal counts attempt. Matched pair visible disabled; mismatch locks all until Hide. Single reveal cannot be hidden; Restart resets attempts/open/matched while keeping fixed deck. Benign local puzzle.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#result",
+      "expected": "0/4 pairs · 0 attempts"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Card 1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "0/4 pairs · 0 attempts"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Card 4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "1/4 pairs · 1 attempts"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Card 2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "1/4 pairs · 1 attempts"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Card 3"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "1/4 pairs · 2 attempts"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#hide"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "1/4 pairs · 2 attempts"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "0/4 pairs · 0 attempts"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
