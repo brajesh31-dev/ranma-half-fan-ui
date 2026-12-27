@@ -1,5 +1,23 @@
 # Recipe Card Math
 
+![Original fan-inspired decorative folio illustration](assets/recipe-card-math.webp)
+
 Scale fictional paper recipe ingredient quantities proportionally by serving count and export the calculated model.
 
-Open index.html directly or serve this folder. No runtime dependencies; local only. Original generated fan-inspired illustration; this unofficial project is not endorsed by rights holders. MIT covers original software, not anime IP or third-party artwork. Fictional educational UI with no martial arts or medical advice.
+[Usage](docs/usage.md) · [Native API](API.md) · [State and data](docs/data-contract.md) · [Accessibility](docs/accessibility.md) · [Integration](docs/integration.md) · [Design tokens](docs/design-tokens.md) · [Troubleshooting](docs/troubleshooting.md)
+
+## Implemented model
+
+Fixed fictional paper token quantities with sample denominator2:120,30,80. Native servings1–12 scales each category q*n/2, renders three labeled cards and model servings summary. Default4, reset explicitly sets2 rather than initial4. Existing save serializes paper-name/units rows only. This is toy paper-token arithmetic, not actual cooking, quantities of food, nutrition or ingredients guidance.
+
+## Worked interaction
+
+Default4 MODEL SERVINGS and three paper-token rows. Set1, first row60 model units. Set3, first row180 model units. Restore two servings:2 and first row120 model units. No practical recipe or export executed.
+
+## Integration and rights
+
+Serve the [standalone page](index.html) with the exact [script](recipe-card-math.js), [stylesheet](recipe-card-math.css) and its source illustration path. This is a fictional independent household stationery and toy model interface, not an official product, real service, scientific calibration, weather forecast or navigation tool. Original software and illustration rights remain distinct. No personal data, network requests or durable storage are required for the original interaction. The module is a browser IIFE with document-wide selectors; no exported class, mount API, custom event or event.detail contract exists. MIT is for original code only ([LICENSE](LICENSE)). Source version and reserved package identity: `@brajesh31-dev/ranma-recipe-card-math@0.1.0`. A separately reviewed code-only v0.1.0 candidate preserves original JS/CSS; the illustrated HTML, artwork, neutral SVG and source documentation/examples are excluded. New type-only selector documentation is not automatically shipped. Public npm submission remains deferred; no publication asserted.
+
+## Verification
+
+[Native contract](contracts/component.json), [type-only selectors](types/component.d.ts), [source-derived scenario](tests/fixtures/scenario.json) and [static test](tests/contract.test.cjs) accompany the original runtime. Static syntax and contract checks are not proof of browser behavior, contrast, accessibility or deployed status. The fixture describes expected actual native actions; browser installation/interaction checks are independent. No original source, artwork or export changed.
