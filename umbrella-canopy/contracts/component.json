@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "component": "umbrella-canopy",
+  "baselineCommit": "f1608eea940c4df55ce912cc58bdebd4fe546303",
+  "source": {
+    "entry": "index.html",
+    "script": "umbrella-canopy.js",
+    "style": "umbrella-canopy.css",
+    "art": "assets/umbrella-canopy.webp",
+    "sha256": {
+      "index.html": "e8d9eeb84f51af1286258a7793b33977a60e51ef3d096b2742ed85f43e1ee660",
+      "umbrella-canopy.js": "2b7a1b838ae812de64af930d6b69f9f41c33a8baedb5f199953ccfdf22796ae9",
+      "umbrella-canopy.css": "39719316de6af7f7b0f575546a0fb07bf55b5456d27b655a5e1bc50ad2a996e0",
+      "assets/umbrella-canopy.webp": "d393e5033173e2713789bd8fbb9459639084f2e344ff0d00db3f5cdb2e4e0470"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ranma-umbrella-canopy",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#n",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "n",
+        "type": "range",
+        "min": "4",
+        "max": "12",
+        "step": "2"
+      }
+    },
+    {
+      "selector": "#a",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "a",
+        "type": "color"
+      }
+    },
+    {
+      "selector": "#b",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "b",
+        "type": "color"
+      }
+    },
+    {
+      "selector": "#save",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "save"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#panels",
+      "domType": "SVGGElement",
+      "markupAttributes": {
+        "id": "panels"
+      }
+    },
+    {
+      "selector": "#umbrella",
+      "domType": "SVGSVGElement",
+      "markupAttributes": {
+        "id": "umbrella",
+        "xmlns": "http://www.w3.org/2000/svg",
+        "viewbox": "0 0 260 260"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native even panel count4–12 and first/second color generate one decorative wedge path per panel using alternating colors. Count independent of colors. Explicit local canopy.svg reads current SVG outerHTML; fixture never downloads. No physical umbrella construction, equipment or weather advice."
+}
