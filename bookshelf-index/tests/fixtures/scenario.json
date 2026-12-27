@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "component": "bookshelf-index",
+  "scenario": "Source-specific Bookshelf Index native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "4 BOOKS"
+    },
+    {
+      "kind": "count",
+      "selector": "#books .card",
+      "expected": 4
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#order",
+        "value": "pages"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#books .card:first-child h3",
+          "expected": "Club Notebook"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#books .card:first-child button"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#books .card:first-child button",
+          "expected": "Return Club Notebook"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 BOOKS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#available"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 BOOKS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 BOOKS"
+        },
+        {
+          "kind": "text",
+          "selector": "#books .card:first-child button",
+          "expected": "Return Club Notebook"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#books .card:first-child button"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#books .card:first-child button",
+          "expected": "Check out Club Notebook"
+        }
+      ]
+    }
+  ]
+}
