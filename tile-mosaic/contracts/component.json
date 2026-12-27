@@ -1,0 +1,72 @@
+{
+  "component": "tile-mosaic",
+  "baseline": "f1608eea940c4df55ce912cc58bdebd4fe546303",
+  "package": "@brajesh31-dev/ranma-tile-mosaic",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "color": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "1",
+          "label": "Red"
+        },
+        {
+          "value": "2",
+          "label": "Indigo"
+        },
+        {
+          "value": "0",
+          "label": "Erase"
+        }
+      ]
+    },
+    "sym": {
+      "tag": "input",
+      "attributes": {
+        "type": "checkbox",
+        "checked": null
+      }
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "tiles": {
+      "tag": "div",
+      "attributes": {
+        "class": "tiles"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "color": "read palette index on tile activation",
+    "sym": "read rotational symmetry on click",
+    "undo": "click: previous array",
+    "reset": "click: snapshot then clear"
+  },
+  "runtime": "tile-mosaic.js",
+  "illustration": "assets/tile-mosaic.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
