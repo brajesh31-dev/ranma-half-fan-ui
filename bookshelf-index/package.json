@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/ranma-bookshelf-index",
   "version": "0.1.0",
+  "private": true,
   "description": "Browse fictional school books with a title filter and actual page-count sorting; mark a book as checked out or returned.",
   "license": "MIT",
   "files": [
