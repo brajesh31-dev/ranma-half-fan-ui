@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "component": "memory-cards",
+  "baselineCommit": "f1608eea940c4df55ce912cc58bdebd4fe546303",
+  "source": {
+    "entry": "index.html",
+    "script": "memory-cards.js",
+    "style": "memory-cards.css",
+    "art": "assets/memory-cards.webp",
+    "sha256": {
+      "index.html": "1a7fa65169426d994a81717789e4398e095bb534dde7d2acd12aa7c396ef40db",
+      "memory-cards.js": "cecf16a23071a55a43111307e1e720bc784f5edeb122684c2f21ac58359e3156",
+      "memory-cards.css": "8cb4fba7658b9658ed6c5bd84038fefca759699b983d85dc833080b172dc2f6e",
+      "assets/memory-cards.webp": "77e43d86212cf5bfdea7428bf087b5be7684b7079dbf126281d6d2a0fb9cf35a"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ranma-memory-cards",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#board",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "board",
+        "class": "memory"
+      }
+    },
+    {
+      "selector": "#hide",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "hide"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#board",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "board",
+        "class": "memory"
+      }
+    },
+    {
+      "selector": "#result",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "result",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Eight fixed symbol-word cards, second distinct reveal counts attempt. Matched pair visible disabled; mismatch locks all until Hide. Single reveal cannot be hidden; Restart resets attempts/open/matched while keeping fixed deck. Benign local puzzle."
+}
