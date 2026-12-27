@@ -1,0 +1,1168 @@
+{
+  "schemaVersion": 1,
+  "sourceBaseline": "f1608eea940c4df55ce912cc58bdebd4fe546303",
+  "repo": "brajesh31-dev/ranma-half-fan-ui",
+  "version": "0.1.0",
+  "licenseSha256": "35d04bfae74b636164f8109bdd2b79fbfc759d76933d70d154fcbd26e74139ab",
+  "umbrellaBaseName": "ranma-half-fan-ui",
+  "currentControls": 25,
+  "held": [
+    {
+      "slug": "attendance-stamps",
+      "reasons": [
+        "JS hardcodes named franchise characters. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "attendance-stamps/attendance-stamps.js": "af9fbce9293c84c1cb227380c98a4bd86e083eba3f50e85ffe1fedcbdc352be2",
+        "attendance-stamps/attendance-stamps.css": "a6c3af2e034121cd5372f2acfe20fb225a256e16f02b8ccd21ae4bcbf76debca"
+      }
+    },
+    {
+      "slug": "chore-rota",
+      "reasons": [
+        "JS hardcodes named franchise characters. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "chore-rota/chore-rota.js": "42ca9efbb826d85e97ca16e507cfe44705678801df6da559fdc8caebc8557a84",
+        "chore-rota/chore-rota.css": "365132d188285b1e62ac6f26ab44b2144bd4c5b9a0c82f2eecdafb0252253d99"
+      }
+    },
+    {
+      "slug": "dialogue-editor",
+      "reasons": [
+        "JS hardcodes named franchise characters. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "dialogue-editor/dialogue-editor.js": "829a131f575eb1c3cd0542255f01f95f1900a61114becf287382972c3ea34b6a",
+        "dialogue-editor/dialogue-editor.css": "8a6a7fc657da56107d7286b864f9471be6ca24119942404741a7798557bf057c"
+      }
+    },
+    {
+      "slug": "dojo-queue",
+      "reasons": [
+        "JS hardcodes named franchise characters. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "dojo-queue/dojo-queue.js": "5697a7070e7749c092f33853b88f2b7bff41583e3039bf80cc3fdff4df3a0c82",
+        "dojo-queue/dojo-queue.css": "e36b542e3c2d44920218eb1dc0fa9d01d57e8d35bfadb73134d88a6a131d8727"
+      }
+    },
+    {
+      "slug": "tabletop-score",
+      "reasons": [
+        "JS hardcodes named franchise characters. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "tabletop-score/tabletop-score.js": "76fdbd69f87367d4191a06026e22435f9a81448285f8fe2b4bb6d7590e8f47f1",
+        "tabletop-score/tabletop-score.css": "a419b65091b69ac30aaf14d336cc240d12062431e5d30f1e84e8b29fb4de5f73"
+      }
+    }
+  ],
+  "eligible": [
+    {
+      "slug": "avatar-switch",
+      "baseName": "ranma-avatar-switch",
+      "description": "Switch between two fully clothed fictional cartoon color avatars and customize their accessory tone with reversible changes.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "avatar",
+          "element": "svg",
+          "viewbox": "0 0 260 260"
+        },
+        {
+          "id": "hair",
+          "element": "path",
+          "hostVisualNote": "Consumer-supplied original SVG fillable element; no original avatar shape or artwork provided."
+        },
+        {
+          "id": "ribbon",
+          "element": "rect",
+          "hostVisualNote": "Consumer-supplied original SVG fillable element; no original avatar shape or artwork provided."
+        },
+        {
+          "id": "caption",
+          "element": "p"
+        },
+        {
+          "id": "form",
+          "element": "select",
+          "options": [
+            {
+              "value": "dark"
+            },
+            {
+              "value": "red"
+            }
+          ]
+        },
+        {
+          "id": "accessory",
+          "element": "select",
+          "options": [
+            {
+              "value": "#e5b84f"
+            },
+            {
+              "value": "#274d82"
+            }
+          ]
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "avatar-switch/avatar-switch.js": "06896903554afb77afe6fc1acc4d08cfb67cfae7f8ac1d5a9147a7a7047f3428",
+        "avatar-switch/avatar-switch.css": "401d22c4dd2bc2576c157a3a7f636a3fb536e545081c1342c9a24b0bedc3339f"
+      }
+    },
+    {
+      "slug": "bookshelf-index",
+      "baseName": "ranma-bookshelf-index",
+      "description": "Browse fictional school books with a title filter and actual page-count sorting; mark a book as checked out or returned.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "books",
+          "element": "div"
+        },
+        {
+          "id": "query",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "order",
+          "element": "select",
+          "options": [
+            {
+              "value": "title"
+            },
+            {
+              "value": "pages"
+            }
+          ]
+        },
+        {
+          "id": "available",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "bookshelf-index/bookshelf-index.js": "427b0a4679bb44563f357c48882b02b2404faabebd0843a3ca1129ca3fb2b2d4",
+        "bookshelf-index/bookshelf-index.css": "87d676c524735ff6feeda1293f806f36d384272bcc626b258febc134afad925a"
+      }
+    },
+    {
+      "slug": "costume-palette",
+      "baseName": "ranma-costume-palette",
+      "description": "Set two garment colors on an original model, compare color values and download the actual SVG design.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "garment",
+          "element": "svg",
+          "viewbox": "0 0 300 260"
+        },
+        {
+          "id": "shirt",
+          "element": "path"
+        },
+        {
+          "id": "trim",
+          "element": "path"
+        },
+        {
+          "id": "colors",
+          "element": "p"
+        },
+        {
+          "id": "cloth",
+          "element": "input",
+          "type": "color",
+          "value": "#ac3b32"
+        },
+        {
+          "id": "edge",
+          "element": "input",
+          "type": "color",
+          "value": "#e6c39a"
+        },
+        {
+          "id": "swap",
+          "element": "button"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "costume-palette/costume-palette.js": "e86b61dfbc571de8fcd98b2ed78d85a92b8bfa5cf1cc698f129756b0ba58d37d",
+        "costume-palette/costume-palette.css": "7921484df318d6f82ad4b2889b3d928d7f0d9d4d1b92c5b592cf1772bf7824c2"
+      }
+    },
+    {
+      "slug": "dojo-timetable",
+      "baseName": "ranma-dojo-timetable",
+      "description": "Reserve fictional dojo room sessions in a day timetable, rejecting occupied time slots and allowing release.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "schedule",
+          "element": "div"
+        },
+        {
+          "id": "hour",
+          "element": "select",
+          "options": [
+            {
+              "value": "08:00"
+            },
+            {
+              "value": "09:00"
+            },
+            {
+              "value": "10:00"
+            },
+            {
+              "value": "11:00"
+            },
+            {
+              "value": "12:00"
+            }
+          ]
+        },
+        {
+          "id": "session",
+          "element": "input",
+          "value": "Club meeting",
+          "maxlength": "30"
+        },
+        {
+          "id": "reserve",
+          "element": "button"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "dojo-timetable/dojo-timetable.js": "84cf4df0c2a05697bd951b7fa503adf699eff0ffaf75c0e39e5e9cf8a948e213",
+        "dojo-timetable/dojo-timetable.css": "742ba7c8a65e9002f8aca4218f426e203b91d28a92375146b0a62091e0000d5f"
+      }
+    },
+    {
+      "slug": "fabric-repeat",
+      "baseName": "ranma-fabric-repeat",
+      "description": "Draw a repeating fabric motif using shape, spacing and rotation, and export the precise pattern SVG.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "fabric",
+          "element": "svg",
+          "viewbox": "0 0 320 240"
+        },
+        {
+          "id": "motifs",
+          "element": "g"
+        },
+        {
+          "id": "shape",
+          "element": "select",
+          "options": [
+            {
+              "value": "Diamond"
+            },
+            {
+              "value": "Circle"
+            },
+            {
+              "value": "Stripe"
+            }
+          ]
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "range",
+          "value": "4",
+          "min": "2",
+          "max": "8"
+        },
+        {
+          "id": "angle",
+          "element": "input",
+          "type": "range",
+          "value": "0",
+          "min": "0",
+          "max": "90",
+          "step": "15"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "fabric-repeat/fabric-repeat.js": "1937e357fa98aa0fe3decb6f9332f0068e5de53e5440f9cd5ee907d6eba50539",
+        "fabric-repeat/fabric-repeat.css": "8e582ed467fe43dadc1d651332c5f7ac8cfa2fed821d3c2ece66b8c3ebfc63c7"
+      }
+    },
+    {
+      "slug": "festival-pennant",
+      "baseName": "ranma-festival-pennant",
+      "description": "Design a row of fictional festival pennants, vary accent color and number of flags, and download the actual vector artwork.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "flags",
+          "element": "svg",
+          "viewbox": "0 0 320 220"
+        },
+        {
+          "id": "pennants",
+          "element": "g"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "range",
+          "value": "5",
+          "min": "3",
+          "max": "9"
+        },
+        {
+          "id": "accent",
+          "element": "select",
+          "options": [
+            {
+              "value": "#a63d35"
+            },
+            {
+              "value": "#304f79"
+            }
+          ]
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "festival-pennant/festival-pennant.js": "c9b167c3ac689959733b78cb113b5ab0b04409090bcb287f6e19ffe92fa16421",
+        "festival-pennant/festival-pennant.css": "af0c680ad7e6e7c2c27dbc223a687a84c5503ec528b7354e818a934b23553651"
+      }
+    },
+    {
+      "slug": "household-diary",
+      "baseName": "ranma-household-diary",
+      "description": "Create and edit fictional diary entries, remove and restore them, then export current entries as structured text.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "entries",
+          "element": "div"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "A quiet afternoon",
+          "maxlength": "40"
+        },
+        {
+          "id": "body",
+          "element": "textarea",
+          "rows": "3",
+          "maxlength": "300",
+          "value": "The club notebook is back on the shelf."
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "household-diary/household-diary.js": "0632956663a7547f65ca448cf6cc9fc63988552aa6daf3e38d2eedcc9c097554",
+        "household-diary/household-diary.css": "6eb77075294cab7dc4ed2578d815a44ddd3ebd97126f38585a1abec66d30eea2"
+      }
+    },
+    {
+      "slug": "household-points",
+      "baseName": "ranma-household-points",
+      "description": "Allocate fictional household points to three categories, prevent overspending, and undo a whole allocation.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "ledger",
+          "element": "div"
+        },
+        {
+          "id": "balance",
+          "element": "p"
+        },
+        {
+          "id": "category",
+          "element": "select",
+          "options": [
+            {
+              "value": "School"
+            },
+            {
+              "value": "Household"
+            },
+            {
+              "value": "Festival"
+            }
+          ]
+        },
+        {
+          "id": "points",
+          "element": "input",
+          "type": "number",
+          "value": "5",
+          "min": "1",
+          "max": "30"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "household-points/household-points.js": "6349fa3131686e7f78edb70af687a5e61d36f3261b3db65596edde16daf96b4e",
+        "household-points/household-points.css": "8226748c88d14aff1ba31abab0899d28811b0078e9f4e379531eba0bcc04ba79"
+      }
+    },
+    {
+      "slug": "laundry-sort",
+      "baseName": "ranma-laundry-sort",
+      "description": "Sort fictional fabric tags into matching baskets, report correct placements, and restore the sample.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "baskets",
+          "element": "div"
+        },
+        {
+          "id": "progress",
+          "element": "p"
+        },
+        {
+          "id": "tag",
+          "element": "select",
+          "options": [
+            {
+              "value": "Red scarf"
+            },
+            {
+              "value": "Blue cloth"
+            },
+            {
+              "value": "Ivory towel"
+            },
+            {
+              "value": "Red sash"
+            }
+          ]
+        },
+        {
+          "id": "basket",
+          "element": "select",
+          "options": [
+            {
+              "value": "Red"
+            },
+            {
+              "value": "Blue"
+            },
+            {
+              "value": "Ivory"
+            }
+          ]
+        },
+        {
+          "id": "sort",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "laundry-sort/laundry-sort.js": "2da055cc18e6935ca4ba6ba84f06491340378f1a001d42b7521782d45370ce6c",
+        "laundry-sort/laundry-sort.css": "bc37d8b37d2b20dde677b886eb9333bc672475deb656edc7339cbce5750e9596"
+      }
+    },
+    {
+      "slug": "memory-cards",
+      "baseName": "ranma-memory-cards",
+      "description": "Reveal pairs of fictional manga symbols, retain matched cards, and count attempts; a deterministic sample board supports reproducible play.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "board",
+          "element": "div"
+        },
+        {
+          "id": "result",
+          "element": "p"
+        },
+        {
+          "id": "hide",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "memory-cards/memory-cards.js": "cecf16a23071a55a43111307e1e720bc784f5edeb122684c2f21ac58359e3156",
+        "memory-cards/memory-cards.css": "8cb4fba7658b9658ed6c5bd84038fefca759699b983d85dc833080b172dc2f6e"
+      }
+    },
+    {
+      "slug": "paper-fan",
+      "baseName": "ranma-paper-fan",
+      "description": "Open a decorative paper fan in a geometric model, changing the angle and number of ribs; export the actual SVG.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "fan",
+          "element": "svg",
+          "viewbox": "0 0 320 240"
+        },
+        {
+          "id": "paper",
+          "element": "path"
+        },
+        {
+          "id": "ribs",
+          "element": "g"
+        },
+        {
+          "id": "angle",
+          "element": "input",
+          "type": "range",
+          "value": "100",
+          "min": "20",
+          "max": "160",
+          "step": "10"
+        },
+        {
+          "id": "ribs-count",
+          "element": "input",
+          "type": "range",
+          "value": "7",
+          "min": "3",
+          "max": "11"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "paper-fan/paper-fan.js": "f1244541b2171b0df76843423c03d1c6be8f761425e670fdd7f31bcb78d009de",
+        "paper-fan/paper-fan.css": "6c09dfb5ca037e8ff29c8ad338f8150476e1226cb393e7c7e805ea66a468c9a2"
+      }
+    },
+    {
+      "slug": "paper-noughts",
+      "baseName": "ranma-paper-noughts",
+      "description": "Play two-player local tic-tac-toe on a paper board with winning-line detection, draw recognition and undo.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "board",
+          "element": "div"
+        },
+        {
+          "id": "result",
+          "element": "p"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "paper-noughts/paper-noughts.js": "1d6a1416a312755c5060779aec5d4dc60f11ee75f87b8a72574b2ab79f097835",
+        "paper-noughts/paper-noughts.css": "818747d8123f9636fcd40222e7d1014cf58a906625eb44b5753f278a79503052"
+      }
+    },
+    {
+      "slug": "paper-tickets",
+      "baseName": "ranma-paper-tickets",
+      "description": "Generate a personalized fictional train souvenir ticket from selected departure, destination and date; export the actual SVG.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "ticket",
+          "element": "svg",
+          "viewbox": "0 0 340 200"
+        },
+        {
+          "id": "route",
+          "element": "text"
+        },
+        {
+          "id": "date",
+          "element": "text"
+        },
+        {
+          "id": "from",
+          "element": "select",
+          "options": [
+            {
+              "value": "Dojo"
+            },
+            {
+              "value": "School"
+            },
+            {
+              "value": "Market"
+            }
+          ]
+        },
+        {
+          "id": "to",
+          "element": "select",
+          "options": [
+            {
+              "value": "School"
+            },
+            {
+              "value": "Dojo"
+            },
+            {
+              "value": "Market"
+            }
+          ]
+        },
+        {
+          "id": "day",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-23"
+        },
+        {
+          "id": "swap",
+          "element": "button"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "paper-tickets/paper-tickets.js": "125869fd5c020b01d3975ac18ddabacc38250152f86e8c569e5c7d64941cfcab",
+        "paper-tickets/paper-tickets.css": "39d5a8e1f182c9051ccadea846aaa0986ede1fafae163056f3515d1ecee00337"
+      }
+    },
+    {
+      "slug": "recipe-card-math",
+      "baseName": "ranma-recipe-card-math",
+      "description": "Scale fictional paper recipe ingredient quantities proportionally by serving count and export the calculated model.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "ingredients",
+          "element": "div"
+        },
+        {
+          "id": "servings",
+          "element": "input",
+          "type": "range",
+          "value": "4",
+          "min": "1",
+          "max": "12"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "recipe-card-math/recipe-card-math.js": "48c4ce8dab072d86d8fb4105c05abf77e1882703db6f11079ae94f364ddc0278",
+        "recipe-card-math/recipe-card-math.css": "b55fe46fb5d1f2f56f8e95b7278aed9eca889d60465da77253a5341de13dbdec"
+      }
+    },
+    {
+      "slug": "schedule-overlap",
+      "baseName": "ranma-schedule-overlap",
+      "description": "Check a fictional appointment range against existing activities and display genuine overlap intervals.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "schedule",
+          "element": "div"
+        },
+        {
+          "id": "result",
+          "element": "p"
+        },
+        {
+          "id": "start",
+          "element": "input",
+          "type": "time",
+          "value": "09:30"
+        },
+        {
+          "id": "end",
+          "element": "input",
+          "type": "time",
+          "value": "10:30"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "schedule-overlap/schedule-overlap.js": "d16dc705058109e08cf52f2c5db0134be815b8d223099b33a137bf80305bc04e",
+        "schedule-overlap/schedule-overlap.css": "6d2bac7fbc5be566672580eaa0e28f4d3e4515c717c6cc723d090040d5fcc7b9"
+      }
+    },
+    {
+      "slug": "school-notices",
+      "baseName": "ranma-school-notices",
+      "description": "Create fictional school notices with category filtering and actual priority pinning, removing items with undo.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "notices",
+          "element": "div"
+        },
+        {
+          "id": "text",
+          "element": "input",
+          "value": "Festival rehearsal",
+          "maxlength": "65"
+        },
+        {
+          "id": "category",
+          "element": "select",
+          "options": [
+            {
+              "value": "Club"
+            },
+            {
+              "value": "Class"
+            }
+          ]
+        },
+        {
+          "id": "post",
+          "element": "button"
+        },
+        {
+          "id": "filter",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Club"
+            },
+            {
+              "value": "Class"
+            }
+          ]
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "school-notices/school-notices.js": "a87cb98835c80ede91030b10a157a7dbf50d799785dc2acd4cd0360c0aead2fc",
+        "school-notices/school-notices.css": "b464eb6a262ab45eeb703b88405bdb325f08b9752da0a7d52e5181758c1ebc90"
+      }
+    },
+    {
+      "slug": "tatami-allocation",
+      "baseName": "ranma-tatami-allocation",
+      "description": "Allocate fictional paper room tags to two rooms within their individual capacity limits; move tags reversibly.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "rooms",
+          "element": "div"
+        },
+        {
+          "id": "tag",
+          "element": "select",
+          "options": [
+            {
+              "value": "Red"
+            },
+            {
+              "value": "Blue"
+            },
+            {
+              "value": "Gold"
+            },
+            {
+              "value": "Green"
+            }
+          ]
+        },
+        {
+          "id": "room",
+          "element": "select",
+          "options": [
+            {
+              "value": "East"
+            },
+            {
+              "value": "West"
+            }
+          ]
+        },
+        {
+          "id": "move",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "tatami-allocation/tatami-allocation.js": "c7fcf56dc236b47946dd36f95d100dcca5f1b806ecd8f3f8b90e839c5676f887",
+        "tatami-allocation/tatami-allocation.css": "6e38a6184221a357c8165608ec98e86778cf60b799000e7b1ed089e080c18034"
+      }
+    },
+    {
+      "slug": "tea-room-layout",
+      "baseName": "ranma-tea-room-layout",
+      "description": "Place decorative tea-room cups and paper tokens on a six-slot tray and rotate the full layout without losing pieces.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tray",
+          "element": "div"
+        },
+        {
+          "id": "contents",
+          "element": "p"
+        },
+        {
+          "id": "token",
+          "element": "select",
+          "options": [
+            {
+              "value": "cup"
+            },
+            {
+              "value": "card"
+            },
+            {
+              "value": ""
+            }
+          ]
+        },
+        {
+          "id": "rotate",
+          "element": "button"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "tea-room-layout/tea-room-layout.js": "7e34945ae3be7a12daebf38fd93a1f2d9490436a776484b24d19a59dfde75a10",
+        "tea-room-layout/tea-room-layout.css": "cdba1cd62119299f058e1b29640c2a7bc2b9cd9684d0f3022febb6045d679f3a"
+      }
+    },
+    {
+      "slug": "tile-mosaic",
+      "baseName": "ranma-tile-mosaic",
+      "description": "Paint a 4×4 decorative mosaic in a selected color with rotational symmetry; undo a complete operation.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tiles",
+          "element": "div"
+        },
+        {
+          "id": "color",
+          "element": "select",
+          "options": [
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "0"
+            }
+          ]
+        },
+        {
+          "id": "sym",
+          "element": "input",
+          "type": "checkbox",
+          "checked": true
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "tile-mosaic/tile-mosaic.js": "7010276ac6c3b180bce52c0ad86c8a292ffe06c15957686f325c24ca2da15102",
+        "tile-mosaic/tile-mosaic.css": "d9e8f50fb3cbd82c6312b067a061b3bd4f6450906882f820ff954f20beff2b11"
+      }
+    },
+    {
+      "slug": "umbrella-canopy",
+      "baseName": "ranma-umbrella-canopy",
+      "description": "Alter a decorative umbrella diagram using canopy segments and alternating colors; export the exact design.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "umbrella",
+          "element": "svg",
+          "viewbox": "0 0 260 260"
+        },
+        {
+          "id": "panels",
+          "element": "g"
+        },
+        {
+          "id": "n",
+          "element": "input",
+          "type": "range",
+          "value": "6",
+          "min": "4",
+          "max": "12",
+          "step": "2"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "color",
+          "value": "#a93630"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "color",
+          "value": "#355781"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "umbrella-canopy/umbrella-canopy.js": "2b7a1b838ae812de64af930d6b69f9f41c33a8baedb5f199953ccfdf22796ae9",
+        "umbrella-canopy/umbrella-canopy.css": "39719316de6af7f7b0f575546a0fb07bf55b5456d27b655a5e1bc50ad2a996e0"
+      }
+    }
+  ],
+  "documentationDefaultPolicy": "Host DOM contracts preserve native elements, IDs and option domains. Generated docs cover neutral fictional household, craft and study models. No SVG artwork geometry/path attributes are reproduced; Avatar Switch requires consumer-owned original graphic elements to receive fills. Original JS/CSS stay exact. No HTML, artwork, audio or named franchise data are distributed."
+}
