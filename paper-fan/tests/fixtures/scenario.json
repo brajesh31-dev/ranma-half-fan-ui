@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "component": "paper-fan",
+  "scenario": "Source-specific Paper Fan native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "100\u00b0 \u00b7 7 RIBS"
+    },
+    {
+      "kind": "count",
+      "selector": "#ribs line",
+      "expected": 7
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#angle",
+        "value": "60"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "60\u00b0 \u00b7 7 RIBS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#ribs-count",
+        "value": "3"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "60\u00b0 \u00b7 3 RIBS"
+        },
+        {
+          "kind": "count",
+          "selector": "#ribs line",
+          "expected": 3
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#angle",
+        "value": "160"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "160\u00b0 \u00b7 3 RIBS"
+        }
+      ]
+    }
+  ]
+}
