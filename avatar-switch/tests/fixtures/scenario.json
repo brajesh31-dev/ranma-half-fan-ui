@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "component": "avatar-switch",
+  "sourceSha256": "06896903554afb77afe6fc1acc4d08cfb67cfae7f8ac1d5a9147a7a7047f3428",
+  "scenario": "Two fictional fully clothed color states, native form values dark/red and accessory actual hex options. Change snapshots state even repeated dispatch, draw synchronizes both selects and color fills. Undo restores both state fields; reset defaults dark/gold and clears history. No real identity or transformation.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#caption",
+      "expected": "Dark pigtail"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#form",
+        "value": "red"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#caption",
+          "expected": "Red pigtail"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#accessory",
+        "value": "#274d82"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#caption",
+          "expected": "Red pigtail"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#caption",
+          "expected": "Red pigtail"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#caption",
+          "expected": "Dark pigtail"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#caption",
+          "expected": "Dark pigtail"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
