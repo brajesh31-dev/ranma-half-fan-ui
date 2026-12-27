@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "component": "laundry-sort",
+  "scenario": "Source-specific Laundry Sort native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/4 SORTED"
+    },
+    {
+      "kind": "text",
+      "selector": "#progress",
+      "expected": "0/4 correctly matched"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#sort"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 SORTED"
+        },
+        {
+          "kind": "text",
+          "selector": "#progress",
+          "expected": "1/4 correctly matched"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#basket",
+        "value": "Blue"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 SORTED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#sort"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 SORTED"
+        },
+        {
+          "kind": "text",
+          "selector": "#progress",
+          "expected": "0/4 correctly matched"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#basket",
+        "value": "Red"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 SORTED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#sort"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#progress",
+          "expected": "1/4 correctly matched"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/4 SORTED"
+        },
+        {
+          "kind": "text",
+          "selector": "#progress",
+          "expected": "0/4 correctly matched"
+        }
+      ]
+    }
+  ]
+}
