@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/ranma-attendance-stamps",
   "version": "0.1.0",
+  "private": true,
   "description": "Mark fictional club attendance with reversible present, absent and unmarked stamps and export the record.",
   "license": "MIT",
   "files": [
