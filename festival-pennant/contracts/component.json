@@ -1,0 +1,70 @@
+{
+  "component": "festival-pennant",
+  "baseline": "f1608eea940c4df55ce912cc58bdebd4fe546303",
+  "package": "@brajesh31-dev/ranma-festival-pennant",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "count": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "3",
+        "max": "9",
+        "value": "5"
+      }
+    },
+    "accent": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "#a63d35",
+          "label": "Red"
+        },
+        {
+          "value": "#304f79",
+          "label": "Indigo"
+        }
+      ]
+    },
+    "save": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "flags": {
+      "tag": "svg",
+      "attributes": {
+        "xmlns": "http://www.w3.org/2000/svg",
+        "viewbox": "0 0 320 220"
+      }
+    },
+    "pennants": {
+      "tag": "g",
+      "attributes": {}
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "count": "input: decorative flag count",
+    "accent": "input: alternating palette choice",
+    "save": "click: existing local SVG request"
+  },
+  "runtime": "festival-pennant.js",
+  "illustration": "assets/festival-pennant.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
