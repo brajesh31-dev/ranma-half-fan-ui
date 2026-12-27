@@ -1,0 +1,80 @@
+{
+  "component": "household-points",
+  "baseline": "f1608eea940c4df55ce912cc58bdebd4fe546303",
+  "package": "@brajesh31-dev/ranma-household-points",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "category": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "School",
+          "label": "School"
+        },
+        {
+          "value": "Household",
+          "label": "Household"
+        },
+        {
+          "value": "Festival",
+          "label": "Festival"
+        }
+      ]
+    },
+    "points": {
+      "tag": "input",
+      "attributes": {
+        "type": "number",
+        "min": "1",
+        "max": "30",
+        "value": "5"
+      }
+    },
+    "add": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "ledger": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "balance": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "category": "read fictional category on Allocate",
+    "points": "read whole model points",
+    "add": "click: validate remaining then allocate",
+    "undo": "click: restore prior object"
+  },
+  "runtime": "household-points.js",
+  "illustration": "assets/household-points.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
