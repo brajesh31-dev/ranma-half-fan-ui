@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/ranma-laundry-sort",
   "version": "0.1.0",
+  "private": true,
   "description": "Sort fictional fabric tags into matching baskets, report correct placements, and restore the sample.",
   "license": "MIT",
   "files": [
