@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/ranma-dojo-queue",
   "version": "0.1.0",
+  "private": true,
   "description": "Manage a first-in first-out fictional waiting line, call the next person, and undo the most recent call.",
   "license": "MIT",
   "files": [
