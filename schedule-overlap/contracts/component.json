@@ -1,0 +1,62 @@
+{
+  "component": "schedule-overlap",
+  "baseline": "f1608eea940c4df55ce912cc58bdebd4fe546303",
+  "package": "@brajesh31-dev/ranma-schedule-overlap",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "start": {
+      "tag": "input",
+      "attributes": {
+        "type": "time",
+        "value": "09:30"
+      }
+    },
+    "end": {
+      "tag": "input",
+      "attributes": {
+        "type": "time",
+        "value": "10:30"
+      }
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "schedule": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "result": {
+      "tag": "p",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "start": "input: fictional start time",
+    "end": "input: fictional end time",
+    "reset": "click: restore native sample"
+  },
+  "runtime": "schedule-overlap.js",
+  "illustration": "assets/schedule-overlap.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
