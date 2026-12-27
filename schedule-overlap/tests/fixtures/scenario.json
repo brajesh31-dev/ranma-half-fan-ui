@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "component": "schedule-overlap",
+  "scenario": "Source-specific Schedule Overlap native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "2 CONFLICTS"
+    },
+    {
+      "kind": "count",
+      "selector": "#schedule .card",
+      "expected": 3
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#start",
+        "value": "10:00"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 CONFLICTS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#end",
+        "value": "10:15"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 CONFLICTS"
+        },
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "No overlaps"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#end",
+        "value": "09:00"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "End must follow start."
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 CONFLICTS"
+        },
+        {
+          "kind": "count",
+          "selector": "#schedule .card",
+          "expected": 0
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 CONFLICTS"
+        },
+        {
+          "kind": "count",
+          "selector": "#schedule .card",
+          "expected": 3
+        }
+      ]
+    }
+  ]
+}
