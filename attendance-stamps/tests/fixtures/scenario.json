@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "component": "attendance-stamps",
+  "sourceSha256": "af9fbce9293c84c1cb227380c98a4bd86e083eba3f50e85ffe1fedcbdc352be2",
+  "scenario": "Five fixed fictional names each cycle Unmarked→Present→Absent→Unmarked. Counts present/absent, summary number marked; Reset clears marks. Explicit local JSON export handler exists, fixture does not activate. Held source-only due fixed named runtime. No actual school/attendance record, tracking or communication.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/5 MARKED"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#names button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#counts",
+          "expected": "1 present · 0 absent"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#names button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#counts",
+          "expected": "0 present · 1 absent"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#names button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/5 MARKED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/5 MARKED"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
