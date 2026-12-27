@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "component": "chore-rota",
+  "baselineCommit": "f1608eea940c4df55ce912cc58bdebd4fe546303",
+  "source": {
+    "entry": "index.html",
+    "script": "chore-rota.js",
+    "style": "chore-rota.css",
+    "art": "assets/chore-rota.webp",
+    "sha256": {
+      "index.html": "6d7c13467499e1b008c08632504d6dc59b6d2a8d1b49562f26951267473b4360",
+      "chore-rota.js": "42ca9efbb826d85e97ca16e507cfe44705678801df6da559fdc8caebc8557a84",
+      "chore-rota.css": "365132d188285b1e62ac6f26ab44b2144bd4c5b9a0c82f2eecdafb0252253d99",
+      "assets/chore-rota.webp": "df5aa17a0a349b6e9303b11532016c805c7c4c894bdf70267ceea67596495e5e"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ranma-chore-rota",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": null,
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": false,
+    "availability": "held source-only"
+  },
+  "controls": [
+    {
+      "selector": "#rota",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "rota",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#rotate",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "rotate"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    },
+    {
+      "selector": "#clear",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "clear"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#rota",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "rota",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Three fixed fictional participants and tasks, shift rotates task associations modulo three; completion Set tracks task name, not participant. Undo restores previous shift only; completion persists across rotate/undo. Clear completion resets done Set, not shift/history. Held named franchise runtime; no actual household allocation or people records."
+}
