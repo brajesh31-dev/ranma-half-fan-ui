@@ -1,0 +1,93 @@
+{
+  "component": "laundry-sort",
+  "baseline": "f1608eea940c4df55ce912cc58bdebd4fe546303",
+  "package": "@brajesh31-dev/ranma-laundry-sort",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "tag": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Red scarf",
+          "label": "Red scarf"
+        },
+        {
+          "value": "Blue cloth",
+          "label": "Blue cloth"
+        },
+        {
+          "value": "Ivory towel",
+          "label": "Ivory towel"
+        },
+        {
+          "value": "Red sash",
+          "label": "Red sash"
+        }
+      ]
+    },
+    "basket": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Red",
+          "label": "Red"
+        },
+        {
+          "value": "Blue",
+          "label": "Blue"
+        },
+        {
+          "value": "Ivory",
+          "label": "Ivory"
+        }
+      ]
+    },
+    "sort": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "baskets": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "progress": {
+      "tag": "p",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "tag": "read fixed toy tag on Place",
+    "basket": "read selected toy category",
+    "sort": "click: assign or replace key",
+    "reset": "click: empty object"
+  },
+  "runtime": "laundry-sort.js",
+  "illustration": "assets/laundry-sort.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
