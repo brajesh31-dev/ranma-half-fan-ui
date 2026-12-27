@@ -1,0 +1,55 @@
+{
+  "component": "recipe-card-math",
+  "baseline": "f1608eea940c4df55ce912cc58bdebd4fe546303",
+  "package": "@brajesh31-dev/ranma-recipe-card-math",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "servings": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "1",
+        "max": "12",
+        "value": "4"
+      }
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "save": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "ingredients": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "servings": "input: scale toy paper tokens",
+    "reset": "click: set native range to2",
+    "save": "click: existing local JSON request"
+  },
+  "runtime": "recipe-card-math.js",
+  "illustration": "assets/recipe-card-math.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
