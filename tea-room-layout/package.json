@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/ranma-tea-room-layout",
   "version": "0.1.0",
+  "private": true,
   "description": "Place decorative tea-room cups and paper tokens on a six-slot tray and rotate the full layout without losing pieces.",
   "license": "MIT",
   "files": [
