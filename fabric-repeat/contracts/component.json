@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "component": "fabric-repeat",
+  "baselineCommit": "f1608eea940c4df55ce912cc58bdebd4fe546303",
+  "source": {
+    "entry": "index.html",
+    "script": "fabric-repeat.js",
+    "style": "fabric-repeat.css",
+    "art": "assets/fabric-repeat.webp",
+    "sha256": {
+      "index.html": "0dc3e5bbcd808b76acbcde628d197586dc2773795c38f88d7a32d35065c554f5",
+      "fabric-repeat.js": "1937e357fa98aa0fe3decb6f9332f0068e5de53e5440f9cd5ee907d6eba50539",
+      "fabric-repeat.css": "8e582ed467fe43dadc1d651332c5f7ac8cfa2fed821d3c2ece66b8c3ebfc63c7",
+      "assets/fabric-repeat.webp": "bb9d19fcf266e095f3a170690f7bd67993e5d27719732240b299b989b40bd904"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ranma-fabric-repeat",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#shape",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "shape"
+      }
+    },
+    {
+      "selector": "#count",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "count",
+        "type": "range",
+        "min": "2",
+        "max": "8"
+      }
+    },
+    {
+      "selector": "#angle",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "angle",
+        "type": "range",
+        "min": "0",
+        "max": "90",
+        "step": "15"
+      }
+    },
+    {
+      "selector": "#save",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "save"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#fabric",
+      "domType": "SVGSVGElement",
+      "markupAttributes": {
+        "id": "fabric",
+        "xmlns": "http://www.w3.org/2000/svg",
+        "viewbox": "0 0 320 240"
+      }
+    },
+    {
+      "selector": "#motifs",
+      "domType": "SVGGElement",
+      "markupAttributes": {
+        "id": "motifs"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Three fixed rows × selected columns 2–8, shape Diamond/Circle/Stripe and rotation update motif SVG nodes. Count is 3n independent of angle/shape, spacing derived from columns only. Explicit local fabric.svg handler reads current outerHTML; no actual download in new tests, no physical/textile specifications."
+}
