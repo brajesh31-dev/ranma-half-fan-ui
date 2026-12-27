@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "component": "tatami-allocation",
+  "sourceSha256": "c7fcf56dc236b47946dd36f95d100dcca5f1b806ecd8f3f8b90e839c5676f887",
+  "scenario": "Four decorative paper tags and two room choices cap two each; one tag initially Unassigned (not selectable as destination). Moving same tag to current room no-op, full destination rejected without snapshot. Accepted move replaces tag location and snapshots map; Undo restores. No actual rooms, people, martial arts or capacity planning.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "3/4 ALLOCATED"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#move"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3/4 ALLOCATED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#tag",
+        "value": "Green"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3/4 ALLOCATED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#move"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4/4 ALLOCATED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#tag",
+        "value": "Gold"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4/4 ALLOCATED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#move"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Room is full."
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3/4 ALLOCATED"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
