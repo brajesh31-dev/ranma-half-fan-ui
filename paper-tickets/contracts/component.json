@@ -1,0 +1,108 @@
+{
+  "component": "paper-tickets",
+  "baseline": "f1608eea940c4df55ce912cc58bdebd4fe546303",
+  "package": "@brajesh31-dev/ranma-paper-tickets",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "from": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Dojo",
+          "label": "Dojo"
+        },
+        {
+          "value": "School",
+          "label": "School"
+        },
+        {
+          "value": "Market",
+          "label": "Market"
+        }
+      ]
+    },
+    "to": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "School",
+          "label": "School"
+        },
+        {
+          "value": "Dojo",
+          "label": "Dojo"
+        },
+        {
+          "value": "Market",
+          "label": "Market"
+        }
+      ]
+    },
+    "day": {
+      "tag": "input",
+      "attributes": {
+        "type": "date",
+        "value": "2026-12-23"
+      }
+    },
+    "swap": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "save": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "ticket": {
+      "tag": "svg",
+      "attributes": {
+        "viewbox": "0 0 340 200",
+        "xmlns": "http://www.w3.org/2000/svg"
+      }
+    },
+    "route": {
+      "tag": "text",
+      "attributes": {
+        "x": "20",
+        "y": "94",
+        "font-size": "20"
+      }
+    },
+    "date": {
+      "tag": "text",
+      "attributes": {
+        "x": "20",
+        "y": "131",
+        "font-size": "18"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "from": "input: fictional starting label",
+    "to": "input: fictional destination label",
+    "day": "input: sample date",
+    "swap": "click: exchange labels",
+    "save": "click: existing SVG request only"
+  },
+  "runtime": "paper-tickets.js",
+  "illustration": "assets/paper-tickets.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
