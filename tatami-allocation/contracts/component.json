@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "component": "tatami-allocation",
+  "baselineCommit": "f1608eea940c4df55ce912cc58bdebd4fe546303",
+  "source": {
+    "entry": "index.html",
+    "script": "tatami-allocation.js",
+    "style": "tatami-allocation.css",
+    "art": "assets/tatami-allocation.webp",
+    "sha256": {
+      "index.html": "05ac866bc6e739cb1a54b1ebe146a00e51cd1cb9ac438e9a45bc3e6e4d7b4a07",
+      "tatami-allocation.js": "c7fcf56dc236b47946dd36f95d100dcca5f1b806ecd8f3f8b90e839c5676f887",
+      "tatami-allocation.css": "6e38a6184221a357c8165608ec98e86778cf60b799000e7b1ed089e080c18034",
+      "assets/tatami-allocation.webp": "660d3c76792fafae9b2a1fefa358e9db81c406c252749f84569d443ccd6eeb32"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ranma-tatami-allocation",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#tag",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "tag"
+      }
+    },
+    {
+      "selector": "#room",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "room"
+      }
+    },
+    {
+      "selector": "#move",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "move"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#rooms",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "rooms",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Four decorative paper tags and two room choices cap two each; one tag initially Unassigned (not selectable as destination). Moving same tag to current room no-op, full destination rejected without snapshot. Accepted move replaces tag location and snapshots map; Undo restores. No actual rooms, people, martial arts or capacity planning."
+}
