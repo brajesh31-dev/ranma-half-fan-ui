@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "umbrella-canopy",
+  "sourceSha256": "2b7a1b838ae812de64af930d6b69f9f41c33a8baedb5f199953ccfdf22796ae9",
+  "scenario": "Native even panel count4–12 and first/second color generate one decorative wedge path per panel using alternating colors. Count independent of colors. Explicit local canopy.svg reads current SVG outerHTML; fixture never downloads. No physical umbrella construction, equipment or weather advice.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "6 PANELS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#n",
+        "value": "10"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "10 PANELS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "#123456"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "10 PANELS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#n",
+        "value": "4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 PANELS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
