@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "component": "paper-noughts",
+  "scenario": "Source-specific Paper Noughts native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#result",
+      "expected": "X to move"
+    },
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 TURNS"
+    },
+    {
+      "kind": "count",
+      "selector": "#board button",
+      "expected": 9
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#board button:nth-child(1)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "O to move"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#board button:nth-child(4)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "X to move"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#board button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 TURNS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#board button:nth-child(5)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 TURNS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#board button:nth-child(3)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "X wins"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "5 TURNS"
+        },
+        {
+          "kind": "count",
+          "selector": "#board button:disabled",
+          "expected": 9
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "X to move"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 TURNS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 TURNS"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#undo",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}
