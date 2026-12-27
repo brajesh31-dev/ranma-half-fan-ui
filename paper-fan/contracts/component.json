@@ -1,0 +1,74 @@
+{
+  "component": "paper-fan",
+  "baseline": "f1608eea940c4df55ce912cc58bdebd4fe546303",
+  "package": "@brajesh31-dev/ranma-paper-fan",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "angle": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "20",
+        "max": "160",
+        "step": "10",
+        "value": "100"
+      }
+    },
+    "ribs-count": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "3",
+        "max": "11",
+        "value": "7"
+      }
+    },
+    "save": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "fan": {
+      "tag": "svg",
+      "attributes": {
+        "xmlns": "http://www.w3.org/2000/svg",
+        "viewbox": "0 0 320 240"
+      }
+    },
+    "paper": {
+      "tag": "path",
+      "attributes": {
+        "fill": "#a23e36",
+        "stroke": "#613d37",
+        "stroke-width": "2"
+      }
+    },
+    "ribs": {
+      "tag": "g",
+      "attributes": {}
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "angle": "input: toy opening parameter",
+    "ribs-count": "input: decorative line count",
+    "save": "click: existing local SVG request"
+  },
+  "runtime": "paper-fan.js",
+  "illustration": "assets/paper-fan.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
