@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "component": "tea-room-layout",
+  "baselineCommit": "f1608eea940c4df55ce912cc58bdebd4fe546303",
+  "source": {
+    "entry": "index.html",
+    "script": "tea-room-layout.js",
+    "style": "tea-room-layout.css",
+    "art": "assets/tea-room-layout.webp",
+    "sha256": {
+      "index.html": "f8418708b800bb0573448f7cad5a8167c718cc48f59e46b70705c8d548f7a725",
+      "tea-room-layout.js": "7e34945ae3be7a12daebf38fd93a1f2d9490436a776484b24d19a59dfde75a10",
+      "tea-room-layout.css": "cdba1cd62119299f058e1b29640c2a7bc2b9cd9684d0f3022febb6045d679f3a",
+      "assets/tea-room-layout.webp": "d77fac3fd538aff4e0efeb5f993edfd8c802d6f170217f21e51b9d3ecbad00f7"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ranma-tea-room-layout",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#token",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "token"
+      }
+    },
+    {
+      "selector": "#tray",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "tray",
+        "class": "tray"
+      }
+    },
+    {
+      "selector": "#rotate",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "rotate"
+      }
+    },
+    {
+      "selector": "#clear",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "clear"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#tray",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "tray",
+        "class": "tray"
+      }
+    },
+    {
+      "selector": "#contents",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "contents",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Six decorative slots initially two cups and one paper card. Click writes chosen token (cup/card/empty), overwrites existing without adding count. Rotate shifts last to first, preserving counts. Clear empties all. No actual food/drink serving, order or reservation."
+}
