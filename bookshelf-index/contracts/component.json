@@ -1,0 +1,69 @@
+{
+  "component": "bookshelf-index",
+  "baseline": "f1608eea940c4df55ce912cc58bdebd4fe546303",
+  "package": "@brajesh31-dev/ranma-bookshelf-index",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "query": {
+      "tag": "input",
+      "attributes": {
+        "type": "search"
+      }
+    },
+    "order": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "title",
+          "label": "Title"
+        },
+        {
+          "value": "pages",
+          "label": "Pages"
+        }
+      ]
+    },
+    "available": {
+      "tag": "input",
+      "attributes": {
+        "type": "checkbox"
+      }
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "books": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "query": "input: title substring",
+    "order": "change: title/pages sort",
+    "available": "change: hide checked-out titles",
+    "reset": "click: clear filters only"
+  },
+  "runtime": "bookshelf-index.js",
+  "illustration": "assets/bookshelf-index.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
