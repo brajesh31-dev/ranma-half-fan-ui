@@ -1,0 +1,51 @@
+{
+  "component": "paper-noughts",
+  "baseline": "f1608eea940c4df55ce912cc58bdebd4fe546303",
+  "package": "@brajesh31-dev/ranma-paper-noughts",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "board": {
+      "tag": "div",
+      "attributes": {
+        "class": "noughts"
+      }
+    },
+    "result": {
+      "tag": "p",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "undo": "click: clear most recent occupied cell",
+    "reset": "click: empty board/history"
+  },
+  "runtime": "paper-noughts.js",
+  "illustration": "assets/paper-noughts.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
