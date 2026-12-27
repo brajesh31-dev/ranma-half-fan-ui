@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "component": "dojo-queue",
+  "baselineCommit": "f1608eea940c4df55ce912cc58bdebd4fe546303",
+  "source": {
+    "entry": "index.html",
+    "script": "dojo-queue.js",
+    "style": "dojo-queue.css",
+    "art": "assets/dojo-queue.webp",
+    "sha256": {
+      "index.html": "458737bec0eca0f06b2220ac17173f2823d5ebe68650474259f955e734f74dda",
+      "dojo-queue.js": "5697a7070e7749c092f33853b88f2b7bff41583e3039bf80cc3fdff4df3a0c82",
+      "dojo-queue.css": "e36b542e3c2d44920218eb1dc0fa9d01d57e8d35bfadb73134d88a6a131d8727",
+      "assets/dojo-queue.webp": "3eaf7cc28d4f758b596d7a571471b05ac552690cee0812ef576a5cb578273f4e"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ranma-dojo-queue",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": null,
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": false,
+    "availability": "held source-only"
+  },
+  "controls": [
+    {
+      "selector": "#name",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "name",
+        "maxlength": "25"
+      }
+    },
+    {
+      "selector": "#join",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "join"
+      }
+    },
+    {
+      "selector": "#call",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "call"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#line",
+      "domType": "HTMLOListElement",
+      "markupAttributes": {
+        "id": "line"
+      }
+    },
+    {
+      "selector": "#next",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "next",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Two fixed fictional named queue entries; Join trims nonempty text and appends, duplicates allowed. Call shifts front into completion history; Undo prepends most recent called, not undo Join. Empty Call/Undo disabled appropriately; no reset except reload. Held runtime named franchise values; no actual people, waiting service or combat instruction."
+}
