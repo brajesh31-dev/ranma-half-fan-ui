@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/ranma-tabletop-score",
   "version": "0.1.0",
+  "private": true,
   "description": "Keep reversible score for a fictional tabletop game, with a seven-point win condition and an actual event log.",
   "license": "MIT",
   "files": [
