@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "component": "household-diary",
+  "scenario": "Source-specific Household Diary native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 ENTRIES"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#title",
+        "value": "Paper note"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 ENTRIES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#body",
+        "value": "Small card."
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 ENTRIES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#save"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 ENTRIES"
+        },
+        {
+          "kind": "text",
+          "selector": "#entries .card h3",
+          "expected": "Paper note"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#entries .card button:first-of-type"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#save",
+          "expected": "Save edit"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#title",
+        "value": "Revised card"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#save",
+          "expected": "Save edit"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#save"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 ENTRIES"
+        },
+        {
+          "kind": "text",
+          "selector": "#entries .card h3",
+          "expected": "Revised card"
+        },
+        {
+          "kind": "text",
+          "selector": "#save",
+          "expected": "Add entry"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#entries .card button:nth-of-type(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 ENTRIES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 ENTRIES"
+        },
+        {
+          "kind": "text",
+          "selector": "#entries .card h3",
+          "expected": "Revised card"
+        }
+      ]
+    }
+  ]
+}
