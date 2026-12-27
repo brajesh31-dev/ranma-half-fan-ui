@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "component": "fabric-repeat",
+  "sourceSha256": "1937e357fa98aa0fe3decb6f9332f0068e5de53e5440f9cd5ee907d6eba50539",
+  "scenario": "Three fixed rows × selected columns 2–8, shape Diamond/Circle/Stripe and rotation update motif SVG nodes. Count is 3n independent of angle/shape, spacing derived from columns only. Explicit local fabric.svg handler reads current outerHTML; no actual download in new tests, no physical/textile specifications.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "12 MOTIFS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "6"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "18 MOTIFS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#shape",
+        "value": "Circle"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "18 MOTIFS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#angle",
+        "value": "45"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "18 MOTIFS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "6 MOTIFS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
