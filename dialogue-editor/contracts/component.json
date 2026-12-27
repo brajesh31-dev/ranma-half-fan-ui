@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "component": "dialogue-editor",
+  "baselineCommit": "f1608eea940c4df55ce912cc58bdebd4fe546303",
+  "source": {
+    "entry": "index.html",
+    "script": "dialogue-editor.js",
+    "style": "dialogue-editor.css",
+    "art": "assets/dialogue-editor.webp",
+    "sha256": {
+      "index.html": "556976a4d2f4ba5b43bff5ecdeba939b93e2b1886199d504c2cc889f043584c1",
+      "dialogue-editor.js": "829a131f575eb1c3cd0542255f01f95f1900a61114becf287382972c3ea34b6a",
+      "dialogue-editor.css": "8a6a7fc657da56107d7286b864f9471be6ca24119942404741a7798557bf057c",
+      "assets/dialogue-editor.webp": "397084f15232cae57ce97f707e87e40fe66d364c91ffebc457796e10872aa404"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ranma-dialogue-editor",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": null,
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": false,
+    "availability": "held source-only"
+  },
+  "controls": [
+    {
+      "selector": "#a",
+      "domType": "HTMLTextAreaElement",
+      "markupAttributes": {
+        "id": "a",
+        "rows": "2",
+        "maxlength": "100"
+      }
+    },
+    {
+      "selector": "#b",
+      "domType": "HTMLTextAreaElement",
+      "markupAttributes": {
+        "id": "b",
+        "rows": "2",
+        "maxlength": "100"
+      }
+    },
+    {
+      "selector": "#shape",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "shape"
+      }
+    },
+    {
+      "selector": "#swap",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "swap"
+      }
+    },
+    {
+      "selector": "#save",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "save"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#one",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "one",
+        "class": "bubble"
+      }
+    },
+    {
+      "selector": "#two",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "two",
+        "class": "bubble"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Two fixed fictional speaker labels in exact runtime. Native lines rendered literal text, shape applied to scene dataset; swap exchanges line texts, labels remain. Summary combined JS string length, spaces included; empty allowed. Explicit local dialogue.txt handler uses fixed labels, not invoked. Held named runtime; no actual conversation/message or real records. New tests use neutral synthetic lines only."
+}
