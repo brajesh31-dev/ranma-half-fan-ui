@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "component": "dojo-queue",
+  "sourceSha256": "5697a7070e7749c092f33853b88f2b7bff41583e3039bf80cc3fdff4df3a0c82",
+  "scenario": "Two fixed fictional named queue entries; Join trims nonempty text and appends, duplicates allowed. Call shifts front into completion history; Undo prepends most recent called, not undo Join. Empty Call/Undo disabled appropriately; no reset except reload. Held runtime named franchise values; no actual people, waiting service or combat instruction.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "2 WAITING"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#name",
+        "value": "Sample visitor"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 WAITING"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#join"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 WAITING"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#call"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 WAITING"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 WAITING"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
