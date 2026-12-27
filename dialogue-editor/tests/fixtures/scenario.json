@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "component": "dialogue-editor",
+  "sourceSha256": "829a131f575eb1c3cd0542255f01f95f1900a61114becf287382972c3ea34b6a",
+  "scenario": "Two fixed fictional speaker labels in exact runtime. Native lines rendered literal text, shape applied to scene dataset; swap exchanges line texts, labels remain. Summary combined JS string length, spaces included; empty allowed. Explicit local dialogue.txt handler uses fixed labels, not invoked. Held named runtime; no actual conversation/message or real records. New tests use neutral synthetic lines only.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "53 CHARACTERS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "Sample question"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "41 CHARACTERS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#b",
+        "value": "Sample reply"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "27 CHARACTERS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#swap"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "27 CHARACTERS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#shape",
+        "value": "square"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "27 CHARACTERS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
