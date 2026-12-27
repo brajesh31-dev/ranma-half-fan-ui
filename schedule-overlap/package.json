@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/ranma-schedule-overlap",
   "version": "0.1.0",
+  "private": true,
   "description": "Check a fictional appointment range against existing activities and display genuine overlap intervals.",
   "license": "MIT",
   "files": [
