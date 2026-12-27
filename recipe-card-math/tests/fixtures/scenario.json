@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "component": "recipe-card-math",
+  "scenario": "Source-specific Recipe Card Math native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "4 MODEL SERVINGS"
+    },
+    {
+      "kind": "count",
+      "selector": "#ingredients .card",
+      "expected": 3
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#servings",
+        "value": "1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 MODEL SERVINGS"
+        },
+        {
+          "kind": "text",
+          "selector": "#ingredients .card:first-child",
+          "expected": "Paper flour tokens \u00b7 60 model units"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#servings",
+        "value": "3"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 MODEL SERVINGS"
+        },
+        {
+          "kind": "text",
+          "selector": "#ingredients .card:first-child",
+          "expected": "Paper flour tokens \u00b7 180 model units"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 MODEL SERVINGS"
+        },
+        {
+          "kind": "value",
+          "selector": "#servings",
+          "expected": "2"
+        }
+      ]
+    }
+  ]
+}
