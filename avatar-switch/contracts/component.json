@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "component": "avatar-switch",
+  "baselineCommit": "f1608eea940c4df55ce912cc58bdebd4fe546303",
+  "source": {
+    "entry": "index.html",
+    "script": "avatar-switch.js",
+    "style": "avatar-switch.css",
+    "art": "assets/avatar-switch.webp",
+    "sha256": {
+      "index.html": "ab1efef7873e92aebe0103ff9420f7c0d0bf28e6ef18d2427fb75d6279f851ad",
+      "avatar-switch.js": "06896903554afb77afe6fc1acc4d08cfb67cfae7f8ac1d5a9147a7a7047f3428",
+      "avatar-switch.css": "401d22c4dd2bc2576c157a3a7f636a3fb536e545081c1342c9a24b0bedc3339f",
+      "assets/avatar-switch.webp": "ad97ce16cf0f6c2558cd80dec022d3923545455771f177df8133519ecf4fa46f"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ranma-avatar-switch",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#form",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "form"
+      }
+    },
+    {
+      "selector": "#accessory",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "accessory"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#hair",
+      "domType": "SVGPathElement",
+      "markupAttributes": {
+        "id": "hair",
+        "d": "M94 69Q92 19 130 24Q174 17 178 67L181 103Q199 127 188 154L166 139 157 94H95Z",
+        "fill": "#20242e"
+      }
+    },
+    {
+      "selector": "#ribbon",
+      "domType": "SVGRectElement",
+      "markupAttributes": {
+        "id": "ribbon",
+        "x": "116",
+        "y": "130",
+        "width": "28",
+        "height": "90",
+        "fill": "#e5b84f"
+      }
+    },
+    {
+      "selector": "#caption",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "caption",
+        "class": "display"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Two fictional fully clothed color states, native form values dark/red and accessory actual hex options. Change snapshots state even repeated dispatch, draw synchronizes both selects and color fills. Undo restores both state fields; reset defaults dark/gold and clears history. No real identity or transformation."
+}
