@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "component": "dojo-timetable",
+  "baselineCommit": "f1608eea940c4df55ce912cc58bdebd4fe546303",
+  "source": {
+    "entry": "index.html",
+    "script": "dojo-timetable.js",
+    "style": "dojo-timetable.css",
+    "art": "assets/dojo-timetable.webp",
+    "sha256": {
+      "index.html": "82e91b07e932796225a2d79f6907f5c3da7e0e9a818445b317f1fb87a6da2aec",
+      "dojo-timetable.js": "84cf4df0c2a05697bd951b7fa503adf699eff0ffaf75c0e39e5e9cf8a948e213",
+      "dojo-timetable.css": "742ba7c8a65e9002f8aca4218f426e203b91d28a92375146b0a62091e0000d5f",
+      "assets/dojo-timetable.webp": "f75c4b8bfbe568255335c612a5be637f20832d35b8a7686223a7b4a8ba292b86"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ranma-dojo-timetable",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#hour",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "hour"
+      }
+    },
+    {
+      "selector": "#session",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "session",
+        "maxlength": "30"
+      }
+    },
+    {
+      "selector": "#reserve",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reserve"
+      }
+    },
+    {
+      "selector": "#clear",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "clear"
+      }
+    },
+    {
+      "selector": "#schedule",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "schedule",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#schedule",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "schedule",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Five fixed invented hours; 09:00 initially occupied. Reserve selected hour requires trimmed nonempty session and rejects already occupied hour, no overwrite. Release deletes selected occupied key; Clear removes all including initial sample. Status may remain stale after release/clear. No actual facility, reservation, combat training or scheduling."
+}
