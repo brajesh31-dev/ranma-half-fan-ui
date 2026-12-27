@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "component": "costume-palette",
+  "baselineCommit": "f1608eea940c4df55ce912cc58bdebd4fe546303",
+  "source": {
+    "entry": "index.html",
+    "script": "costume-palette.js",
+    "style": "costume-palette.css",
+    "art": "assets/costume-palette.webp",
+    "sha256": {
+      "index.html": "f2c1885ab76a2774840374a9c80efaca13c36bbac65769d07b87fd345ab212fa",
+      "costume-palette.js": "e86b61dfbc571de8fcd98b2ed78d85a92b8bfa5cf1cc698f129756b0ba58d37d",
+      "costume-palette.css": "7921484df318d6f82ad4b2889b3d928d7f0d9d4d1b92c5b592cf1772bf7824c2",
+      "assets/costume-palette.webp": "0f88a63f88816d8595d20db82dd4f2e6c6dda482227eab41a58a901f35c66aa5"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ranma-costume-palette",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#cloth",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "cloth",
+        "type": "color"
+      }
+    },
+    {
+      "selector": "#edge",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "edge",
+        "type": "color"
+      }
+    },
+    {
+      "selector": "#swap",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "swap"
+      }
+    },
+    {
+      "selector": "#export",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "export"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#garment",
+      "domType": "SVGSVGElement",
+      "markupAttributes": {
+        "id": "garment",
+        "xmlns": "http://www.w3.org/2000/svg",
+        "viewbox": "0 0 300 260"
+      }
+    },
+    {
+      "selector": "#shirt",
+      "domType": "SVGPathElement",
+      "markupAttributes": {
+        "id": "shirt",
+        "d": "M95 25 125 12Q150 38 175 12L205 25 270 78 235 120 205 104V240H95V104L65 120 30 78Z",
+        "fill": "#ac3b32",
+        "stroke": "#332830",
+        "stroke-width": "4"
+      }
+    },
+    {
+      "selector": "#trim",
+      "domType": "SVGPathElement",
+      "markupAttributes": {
+        "id": "trim",
+        "d": "M138 30H162V240H138Z",
+        "fill": "#e6c39a"
+      }
+    },
+    {
+      "selector": "#colors",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "colors",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Two native colors set garment and trim SVG fill, displayed uppercase hex pair. Swap exchanges current colors; same colors allowed. Explicit download costume.svg handler exports current authored generic SVG markup; no actual file generated here, no tailoring or official costume copy."
+}
