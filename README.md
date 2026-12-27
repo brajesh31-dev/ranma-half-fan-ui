@@ -37,35 +37,35 @@ The actual gallery categories:
 
 ## Components
 
-All source pages and 26 existing illustration references are preserved. Proposed package identities do not assert publication; Attendance Stamps, Chore Rota, Dialogue Editor, Dojo Queue and Tabletop Score remain source-only due named data.
+All source pages and 26 existing illustration references are preserved. 20 individual original-code GitHub versions and the umbrella have been verified; Attendance Stamps, Chore Rota, Dialogue Editor, Dojo Queue and Tabletop Score remain source-only due named data.
 
-| Group | Chapter and source art | Functional model | Proposed strict v0.1.0 |
+| Group | Chapter and source art | Functional model | Verified GitHub strict v0.1.0 |
 |---|---|---|---|
-| Dojo records | ![Existing Dojo Timetable illustration](dojo-timetable/assets/dojo-timetable.webp) [Dojo Timetable](dojo-timetable/) | Reserve fictional dojo room sessions in a day timetable, rejecting occupied time slots and allowing release. | @brajesh31-dev/ranma-dojo-timetable@0.1.0 candidate |
-| Dojo records | ![Existing Tatami Allocation illustration](tatami-allocation/assets/tatami-allocation.webp) [Tatami Allocation](tatami-allocation/) | Allocate fictional paper room tags to two rooms within their individual capacity limits; move tags reversibly. | @brajesh31-dev/ranma-tatami-allocation@0.1.0 candidate |
+| Dojo records | ![Existing Dojo Timetable illustration](dojo-timetable/assets/dojo-timetable.webp) [Dojo Timetable](dojo-timetable/) | Reserve fictional dojo room sessions in a day timetable, rejecting occupied time slots and allowing release. | @brajesh31-dev/ranma-dojo-timetable@0.1.0 (GitHub verified) |
+| Dojo records | ![Existing Tatami Allocation illustration](tatami-allocation/assets/tatami-allocation.webp) [Tatami Allocation](tatami-allocation/) | Allocate fictional paper room tags to two rooms within their individual capacity limits; move tags reversibly. | @brajesh31-dev/ranma-tatami-allocation@0.1.0 (GitHub verified) |
 | Dojo records | ![Existing Dojo Queue illustration](dojo-queue/assets/dojo-queue.webp) [Dojo Queue](dojo-queue/) | Manage a first-in first-out fictional waiting line, call the next person, and undo the most recent call. | Source-only (named runtime) |
 | Dojo records | ![Existing Attendance Stamps illustration](attendance-stamps/assets/attendance-stamps.webp) [Attendance Stamps](attendance-stamps/) | Mark fictional club attendance with reversible present, absent and unmarked stamps and export the record. | Source-only (named runtime) |
 | Household records | ![Existing Chore Rota illustration](chore-rota/assets/chore-rota.webp) [Chore Rota](chore-rota/) | Rotate assignments among fictional household members without duplicate tasks; undo the rotation or mark individual tasks complete. | Source-only (named runtime) |
-| Design desk | ![Existing Costume Palette illustration](costume-palette/assets/costume-palette.webp) [Costume Palette](costume-palette/) | Set two garment colors on an original model, compare color values and download the actual SVG design. | @brajesh31-dev/ranma-costume-palette@0.1.0 candidate |
-| Design desk | ![Existing Fabric Repeat illustration](fabric-repeat/assets/fabric-repeat.webp) [Fabric Repeat](fabric-repeat/) | Draw a repeating fabric motif using shape, spacing and rotation, and export the precise pattern SVG. | @brajesh31-dev/ranma-fabric-repeat@0.1.0 candidate |
-| Design desk | ![Existing Avatar Switch illustration](avatar-switch/assets/avatar-switch.webp) [Avatar Switch](avatar-switch/) | Switch between two fully clothed fictional cartoon color avatars and customize their accessory tone with reversible changes. | @brajesh31-dev/ranma-avatar-switch@0.1.0 candidate |
-| Design desk | ![Existing Umbrella Canopy illustration](umbrella-canopy/assets/umbrella-canopy.webp) [Umbrella Canopy](umbrella-canopy/) | Alter a decorative umbrella diagram using canopy segments and alternating colors; export the exact design. | @brajesh31-dev/ranma-umbrella-canopy@0.1.0 candidate |
-| Household records | ![Existing Tea Room Layout illustration](tea-room-layout/assets/tea-room-layout.webp) [Tea Room Layout](tea-room-layout/) | Place decorative tea-room cups and paper tokens on a six-slot tray and rotate the full layout without losing pieces. | @brajesh31-dev/ranma-tea-room-layout@0.1.0 candidate |
-| School life | ![Existing School Notices illustration](school-notices/assets/school-notices.webp) [School Notices](school-notices/) | Create fictional school notices with category filtering and actual priority pinning, removing items with undo. | @brajesh31-dev/ranma-school-notices@0.1.0 candidate |
+| Design desk | ![Existing Costume Palette illustration](costume-palette/assets/costume-palette.webp) [Costume Palette](costume-palette/) | Set two garment colors on an original model, compare color values and download the actual SVG design. | @brajesh31-dev/ranma-costume-palette@0.1.0 (GitHub verified) |
+| Design desk | ![Existing Fabric Repeat illustration](fabric-repeat/assets/fabric-repeat.webp) [Fabric Repeat](fabric-repeat/) | Draw a repeating fabric motif using shape, spacing and rotation, and export the precise pattern SVG. | @brajesh31-dev/ranma-fabric-repeat@0.1.0 (GitHub verified) |
+| Design desk | ![Existing Avatar Switch illustration](avatar-switch/assets/avatar-switch.webp) [Avatar Switch](avatar-switch/) | Switch between two fully clothed fictional cartoon color avatars and customize their accessory tone with reversible changes. | @brajesh31-dev/ranma-avatar-switch@0.1.0 (GitHub verified) |
+| Design desk | ![Existing Umbrella Canopy illustration](umbrella-canopy/assets/umbrella-canopy.webp) [Umbrella Canopy](umbrella-canopy/) | Alter a decorative umbrella diagram using canopy segments and alternating colors; export the exact design. | @brajesh31-dev/ranma-umbrella-canopy@0.1.0 (GitHub verified) |
+| Household records | ![Existing Tea Room Layout illustration](tea-room-layout/assets/tea-room-layout.webp) [Tea Room Layout](tea-room-layout/) | Place decorative tea-room cups and paper tokens on a six-slot tray and rotate the full layout without losing pieces. | @brajesh31-dev/ranma-tea-room-layout@0.1.0 (GitHub verified) |
+| School life | ![Existing School Notices illustration](school-notices/assets/school-notices.webp) [School Notices](school-notices/) | Create fictional school notices with category filtering and actual priority pinning, removing items with undo. | @brajesh31-dev/ranma-school-notices@0.1.0 (GitHub verified) |
 | Story desk | ![Existing Dialogue Editor illustration](dialogue-editor/assets/dialogue-editor.webp) [Dialogue Editor](dialogue-editor/) | Swap text between fixed speaker slots; adjust bubble shape and preview harmless invented text (held source-only). | Source-only (named runtime) |
-| Puzzle room | ![Existing Memory Cards illustration](memory-cards/assets/memory-cards.webp) [Memory Cards](memory-cards/) | Reveal pairs of fictional manga symbols, retain matched cards, and count attempts; a deterministic sample board supports reproducible play. | @brajesh31-dev/ranma-memory-cards@0.1.0 candidate |
-| Puzzle room | ![Existing Tile Mosaic illustration](tile-mosaic/assets/tile-mosaic.webp) [Tile Mosaic](tile-mosaic/) | Paint a 4×4 decorative mosaic in a selected color with rotational symmetry; undo a complete operation. | @brajesh31-dev/ranma-tile-mosaic@0.1.0 candidate |
-| Puzzle room | ![Existing Paper Noughts illustration](paper-noughts/assets/paper-noughts.webp) [Paper Noughts](paper-noughts/) | Play two-player local tic-tac-toe on a paper board with winning-line detection, draw recognition and undo. | @brajesh31-dev/ranma-paper-noughts@0.1.0 candidate |
-| Household records | ![Existing Household Points illustration](household-points/assets/household-points.webp) [Household Points](household-points/) | Allocate fictional household points to three categories, prevent overspending, and undo a whole allocation. | @brajesh31-dev/ranma-household-points@0.1.0 candidate |
-| Household records | ![Existing Recipe Card Math illustration](recipe-card-math/assets/recipe-card-math.webp) [Recipe Card Math](recipe-card-math/) | Proportional model paper-token arithmetic, not cooking or nutrition. | @brajesh31-dev/ranma-recipe-card-math@0.1.0 candidate |
-| Dojo records | ![Existing Schedule Overlap illustration](schedule-overlap/assets/schedule-overlap.webp) [Schedule Overlap](schedule-overlap/) | Check a fictional appointment range against existing activities and display genuine overlap intervals. | @brajesh31-dev/ranma-schedule-overlap@0.1.0 candidate |
-| Design desk | ![Existing Paper Tickets illustration](paper-tickets/assets/paper-tickets.webp) [Paper Tickets](paper-tickets/) | Decorative fictional label and date preview; same-stop validation, no actual travel ticket. | @brajesh31-dev/ranma-paper-tickets@0.1.0 candidate |
-| Household records | ![Existing Laundry Sort illustration](laundry-sort/assets/laundry-sort.webp) [Laundry Sort](laundry-sort/) | Sort fictional fabric tags into matching baskets, report correct placements, and restore the sample. | @brajesh31-dev/ranma-laundry-sort@0.1.0 candidate |
+| Puzzle room | ![Existing Memory Cards illustration](memory-cards/assets/memory-cards.webp) [Memory Cards](memory-cards/) | Reveal pairs of fictional manga symbols, retain matched cards, and count attempts; a deterministic sample board supports reproducible play. | @brajesh31-dev/ranma-memory-cards@0.1.0 (GitHub verified) |
+| Puzzle room | ![Existing Tile Mosaic illustration](tile-mosaic/assets/tile-mosaic.webp) [Tile Mosaic](tile-mosaic/) | Paint a 4×4 decorative mosaic in a selected color with rotational symmetry; undo a complete operation. | @brajesh31-dev/ranma-tile-mosaic@0.1.0 (GitHub verified) |
+| Puzzle room | ![Existing Paper Noughts illustration](paper-noughts/assets/paper-noughts.webp) [Paper Noughts](paper-noughts/) | Play two-player local tic-tac-toe on a paper board with winning-line detection, draw recognition and undo. | @brajesh31-dev/ranma-paper-noughts@0.1.0 (GitHub verified) |
+| Household records | ![Existing Household Points illustration](household-points/assets/household-points.webp) [Household Points](household-points/) | Allocate fictional household points to three categories, prevent overspending, and undo a whole allocation. | @brajesh31-dev/ranma-household-points@0.1.0 (GitHub verified) |
+| Household records | ![Existing Recipe Card Math illustration](recipe-card-math/assets/recipe-card-math.webp) [Recipe Card Math](recipe-card-math/) | Proportional model paper-token arithmetic, not cooking or nutrition. | @brajesh31-dev/ranma-recipe-card-math@0.1.0 (GitHub verified) |
+| Dojo records | ![Existing Schedule Overlap illustration](schedule-overlap/assets/schedule-overlap.webp) [Schedule Overlap](schedule-overlap/) | Check a fictional appointment range against existing activities and display genuine overlap intervals. | @brajesh31-dev/ranma-schedule-overlap@0.1.0 (GitHub verified) |
+| Design desk | ![Existing Paper Tickets illustration](paper-tickets/assets/paper-tickets.webp) [Paper Tickets](paper-tickets/) | Decorative fictional label and date preview; same-stop validation, no actual travel ticket. | @brajesh31-dev/ranma-paper-tickets@0.1.0 (GitHub verified) |
+| Household records | ![Existing Laundry Sort illustration](laundry-sort/assets/laundry-sort.webp) [Laundry Sort](laundry-sort/) | Sort fictional fabric tags into matching baskets, report correct placements, and restore the sample. | @brajesh31-dev/ranma-laundry-sort@0.1.0 (GitHub verified) |
 | Puzzle room | ![Existing Tabletop Score illustration](tabletop-score/assets/tabletop-score.webp) [Tabletop Score](tabletop-score/) | Keep reversible score for a fictional tabletop game, with a seven-point win condition and an actual event log. | Source-only (named runtime) |
-| School life | ![Existing Bookshelf Index illustration](bookshelf-index/assets/bookshelf-index.webp) [Bookshelf Index](bookshelf-index/) | Browse fictional school books with a title filter and actual page-count sorting; mark a book as checked out or returned. | @brajesh31-dev/ranma-bookshelf-index@0.1.0 candidate |
-| Design desk | ![Existing Festival Pennant illustration](festival-pennant/assets/festival-pennant.webp) [Festival Pennant](festival-pennant/) | Design a row of fictional festival pennants, vary accent color and number of flags, and download the actual vector artwork. | @brajesh31-dev/ranma-festival-pennant@0.1.0 candidate |
-| Design desk | ![Existing Paper Fan illustration](paper-fan/assets/paper-fan.webp) [Paper Fan](paper-fan/) | Open a decorative paper fan in a geometric model, changing the angle and number of ribs; export the actual SVG. | @brajesh31-dev/ranma-paper-fan@0.1.0 candidate |
-| Story desk | ![Existing Household Diary illustration](household-diary/assets/household-diary.webp) [Household Diary](household-diary/) | Create and edit fictional diary entries, remove and restore them, then export current entries as structured text. | @brajesh31-dev/ranma-household-diary@0.1.0 candidate |
+| School life | ![Existing Bookshelf Index illustration](bookshelf-index/assets/bookshelf-index.webp) [Bookshelf Index](bookshelf-index/) | Browse fictional school books with a title filter and actual page-count sorting; mark a book as checked out or returned. | @brajesh31-dev/ranma-bookshelf-index@0.1.0 (GitHub verified) |
+| Design desk | ![Existing Festival Pennant illustration](festival-pennant/assets/festival-pennant.webp) [Festival Pennant](festival-pennant/) | Design a row of fictional festival pennants, vary accent color and number of flags, and download the actual vector artwork. | @brajesh31-dev/ranma-festival-pennant@0.1.0 (GitHub verified) |
+| Design desk | ![Existing Paper Fan illustration](paper-fan/assets/paper-fan.webp) [Paper Fan](paper-fan/) | Open a decorative paper fan in a geometric model, changing the angle and number of ribs; export the actual SVG. | @brajesh31-dev/ranma-paper-fan@0.1.0 (GitHub verified) |
+| Story desk | ![Existing Household Diary illustration](household-diary/assets/household-diary.webp) [Household Diary](household-diary/) | Create and edit fictional diary entries, remove and restore them, then export current entries as structured text. | @brajesh31-dev/ranma-household-diary@0.1.0 (GitHub verified) |
 
 ## Worked chapter recipes
 
@@ -283,7 +283,7 @@ flowchart TD
   D --> E[Fictional local state]
   E --> F[Text, CSS or decorative SVG]
   E --> G[Optional local file definition]
-  H[Strict candidate archive] --> I[Actual installed JS and CSS]
+  H[Strict original-code archive] --> I[Actual installed JS and CSS]
   I --> J[Compatible isolated host document]
   J --> K[Exact response bytes and state evidence]
 ```
@@ -292,13 +292,13 @@ Strict consumers supply their own compatible labels, IDs, cleared visuals and lo
 
 ## Strict distribution
 
-Baseline f1608eea940c4df55ce912cc58bdebd4fe546303. No historical releases or visible packages observed; original manifest version is not publication. Private source guards are planned for all 26 illustrated manifests while retaining their names and versions. Source archive verifier expects illustrated HTML/WebP, not candidate proof.
+Baseline f1608eea940c4df55ce912cc58bdebd4fe546303. At the original baseline no releases or visible packages were observed; original manifest version is not publication. Private source guards are enabled for all 26 illustrated manifests while retaining their names and versions. Source archive verifier expects illustrated HTML/WebP, not strict original-code distribution proof.
 
-Proposed strict v0.1.0: 20 reviewed generic original JS/CSS pairs plus umbrella @brajesh31-dev/ranma-half-fan-ui; Attendance Stamps, Chore Rota, Dialogue Editor, Dojo Queue and Tabletop Score held source-only because named runtime values are coupled to model. No rewriting to force eligibility. Three destination/scope forms (organization GitHub, personal npm, organization npm) imply 21 identities each, 63 offline archive variants once built and verified. Public npm staging deferred.
+Verified GitHub strict v0.1.0: 20 reviewed generic original JS/CSS pairs plus umbrella @brajesh31-dev/ranma-half-fan-ui; Attendance Stamps, Chore Rota, Dialogue Editor, Dojo Queue and Tabletop Score held source-only because named runtime values are coupled to model. No rewriting to force eligibility. Three destination/scope forms (organization GitHub, personal npm, organization npm) contain 21 identities each, 63 offline-verified archive variants. Public npm staging deferred.
 
 Strict packages omit HTML, all source or neutral replacement art, examples, new source-side types, named franchise values, media/audio/tools/dependencies. Allow exact original eligible scripts/styles, approved code-focused docs/license/metadata only.
 
-When an actual verified archive exists, install in isolated consumer:
+For a verified release archive, install in isolated consumer:
 
     npm install --offline --ignore-scripts --no-package-lock /path/to/verified-code-only.tgz
 
@@ -310,7 +310,7 @@ Existing suite defines all 25 chapters at 930, 390 and 320 CSS pixels (75 cases)
 
     TEST_ONLY=tatami-allocation,paper-noughts,tea-room-layout node tools/test-components.cjs
 
-Source and archive/browser installed proof remain independent. Existing source offline archive verifier covers 26 art-bearing manifests; it is not strict candidate verification. Do not claim source/browser, Pages, CodeQL/advisory, release or package verification from documentation. See [Testing](docs/TESTING.md).
+Source and archive/browser installed proof remain independent. Existing source offline archive verifier covers 26 art-bearing manifests; it is not strict candidate verification. Separate hosted verification and actual registry/release evidence are recorded below. See [Testing](docs/TESTING.md).
 
 Native labels and focus-visible styles, text count/validation, keyboard controls and reduced motion require actual review. Rebuilt room tags, notice rows, tray and puzzle cells may replace focused nodes; test after updates. Decorative paper geometry and model points are not measurements, money or martial-arts guidance. No certification. See [Accessibility](docs/ACCESSIBILITY.md).
 
@@ -319,10 +319,20 @@ Native labels and focus-visible styles, text count/validation, keyboard controls
 | Guide | Purpose |
 |---|---|
 | [Architecture](docs/ARCHITECTURE.md), [Installation](docs/INSTALLATION.md) | Native source and strict host |
-| [Packages](docs/PACKAGES.md), [Release](docs/RELEASE.md) | Strict candidate and independent evidence |
+| [Packages](docs/PACKAGES.md), [Release](docs/RELEASE.md) | Strict original-code and independent evidence |
 | [Testing](docs/TESTING.md), [Accessibility](docs/ACCESSIBILITY.md) | Native state and remaining limits |
 | [Security](SECURITY.md), [Privacy](PRIVACY.md) | Private reports and synthetic local data |
 | [Design](DESIGN.md), [Notice](NOTICE.md), [License](LICENSE) | Rights and design |
 | [Contributing](CONTRIBUTING.md), [Support](SUPPORT.md), [Conduct](CODE_OF_CONDUCT.md), [Changelog](CHANGELOG.md) | Meaningful maintenance |
 
 No real personal records, medical or martial-arts instruction, actual tickets, payments, reservations, communications, navigation, targeting, hazardous guidance, audio/music or file export performed by this audit.
+
+## Verified distribution
+
+The [release inventory](docs/STAGING-INVENTORY.md) records 21 public GitHub package versions and named prereleases (20 controls plus umbrella) with 63 matching release attachments; 42 npm scope-specific archives are prepared offline, not submitted.
+
+    npm install @brajesh31-dev/ranma-half-fan-ui@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+
+### Public versioned downloads
+
+[Umbrella v0.1.0 archive](https://github.com/brajesh31-dev/ranma-half-fan-ui/releases/download/v0.1.0/brajesh31-dev-ranma-half-fan-ui-0.1.0.tgz) · [Tea Room Layout v0.1.0 archive](https://github.com/brajesh31-dev/ranma-half-fan-ui/releases/download/tea-room-layout-v0.1.0/brajesh31-dev-ranma-tea-room-layout-0.1.0.tgz). Both downloaded without authentication, matched their recorded SHA-256, and installed independently in clean offline consumers with scripts disabled. GitHub Packages may require registry authentication; use versioned release links rather than Latest for previews.
