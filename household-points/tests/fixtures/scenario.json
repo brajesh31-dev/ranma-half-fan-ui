@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "component": "household-points",
+  "scenario": "Source-specific Household Points native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "10/30 ALLOCATED"
+    },
+    {
+      "kind": "text",
+      "selector": "#balance",
+      "expected": "20 points left"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "15/30 ALLOCATED"
+        },
+        {
+          "kind": "text",
+          "selector": "#balance",
+          "expected": "15 points left"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#points",
+        "value": "16"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "15/30 ALLOCATED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "15/30 ALLOCATED"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Choose whole points within the remaining budget."
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "10/30 ALLOCATED"
+        },
+        {
+          "kind": "text",
+          "selector": "#balance",
+          "expected": "20 points left"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#undo",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}
