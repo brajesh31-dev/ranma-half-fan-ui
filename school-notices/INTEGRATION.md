@@ -1,8 +1,8 @@
 # Integrating School Notices
 
-Proposed strict v0.1.0 exact original JS/CSS with software license/metadata only. Excludes HTML, artwork, neutral substitutes, source-only declarations, examples, fixtures and media. Compatible authorized host markup required; actual publication pending, public npm deferred.
+Verified GitHub strict v0.1.0 exact original JS/CSS with software license/metadata only. Excludes HTML, artwork, neutral substitutes, source-only declarations, examples, fixtures and media. Compatible authorized host markup required; GitHub version and named prerelease separately verified; public npm deferred.
 
-Only after verified actual publication, visibility and authentication:
+With appropriate GitHub Packages authentication:
 
 ```sh
 npm install @brajesh31-dev/ranma-school-notices@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
