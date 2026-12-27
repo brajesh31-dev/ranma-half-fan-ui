@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/ranma-school-notices",
   "version": "0.1.0",
+  "private": true,
   "description": "Create fictional school notices with category filtering and actual priority pinning, removing items with undo.",
   "license": "MIT",
   "files": [
