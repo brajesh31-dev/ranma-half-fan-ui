@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "component": "school-notices",
+  "baselineCommit": "f1608eea940c4df55ce912cc58bdebd4fe546303",
+  "source": {
+    "entry": "index.html",
+    "script": "school-notices.js",
+    "style": "school-notices.css",
+    "art": "assets/school-notices.webp",
+    "sha256": {
+      "index.html": "56e378f6a6c6c4ecadc671dfa2a21be9468958121b6f54b0fba05556582e8d3d",
+      "school-notices.js": "a87cb98835c80ede91030b10a157a7dbf50d799785dc2acd4cd0360c0aead2fc",
+      "school-notices.css": "b464eb6a262ab45eeb703b88405bdb325f08b9752da0a7d52e5181758c1ebc90",
+      "assets/school-notices.webp": "d2944fa788c80d73993aaa54665a8633d50d8fae5d08c799a3174416bd76017a"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ranma-school-notices",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#text",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "text",
+        "maxlength": "65"
+      }
+    },
+    {
+      "selector": "#category",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "category"
+      }
+    },
+    {
+      "selector": "#post",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "post"
+      }
+    },
+    {
+      "selector": "#filter",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "filter"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    },
+    {
+      "selector": "#notices",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "notices",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#notices",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "notices",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "One initial local fictional notice. Post trimmed nonempty text with category, duplicate allowed, monotonic ID. Pin toggles state, sort pinned first then ID among filtered rows. Remove stores exact record, Undo restores latest removed only, including pin/category, not undo post/pin. Summary visible filtered count. No actual publication/communication/school records."
+}
