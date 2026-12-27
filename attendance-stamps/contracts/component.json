@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "component": "attendance-stamps",
+  "baselineCommit": "f1608eea940c4df55ce912cc58bdebd4fe546303",
+  "source": {
+    "entry": "index.html",
+    "script": "attendance-stamps.js",
+    "style": "attendance-stamps.css",
+    "art": "assets/attendance-stamps.webp",
+    "sha256": {
+      "index.html": "95ace1be67eb481d45827c94ba81a45fad34a62425e3ed988faa0570b8c8495a",
+      "attendance-stamps.js": "af9fbce9293c84c1cb227380c98a4bd86e083eba3f50e85ffe1fedcbdc352be2",
+      "attendance-stamps.css": "a6c3af2e034121cd5372f2acfe20fb225a256e16f02b8ccd21ae4bcbf76debca",
+      "assets/attendance-stamps.webp": "df82f7edf6de7c31742635e37b013975005ebffdffaa45aee18e059337bc8545"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ranma-attendance-stamps",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": null,
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": false,
+    "availability": "held source-only"
+  },
+  "controls": [
+    {
+      "selector": "#names",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "names",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    },
+    {
+      "selector": "#save",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "save"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#names",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "names",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#counts",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "counts",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Five fixed fictional names each cycle Unmarked→Present→Absent→Unmarked. Counts present/absent, summary number marked; Reset clears marks. Explicit local JSON export handler exists, fixture does not activate. Held source-only due fixed named runtime. No actual school/attendance record, tracking or communication."
+}
