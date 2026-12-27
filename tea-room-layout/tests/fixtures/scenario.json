@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "component": "tea-room-layout",
+  "sourceSha256": "7e34945ae3be7a12daebf38fd93a1f2d9490436a776484b24d19a59dfde75a10",
+  "scenario": "Six decorative slots initially two cups and one paper card. Click writes chosen token (cup/card/empty), overwrites existing without adding count. Rotate shifts last to first, preserving counts. Clear empties all. No actual food/drink serving, order or reservation.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "3/6 FILLED"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#rotate"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3/6 FILLED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#token",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3/6 FILLED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Slot 2 cup"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/6 FILLED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/6 FILLED"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
