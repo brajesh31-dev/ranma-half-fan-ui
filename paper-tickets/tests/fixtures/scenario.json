@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "component": "paper-tickets",
+  "scenario": "Source-specific Paper Tickets native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "MODEL TICKET"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#save",
+      "expected": false
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#to",
+        "value": "Dojo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "SAME STOP"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#save",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#to",
+        "value": "Market"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "MODEL TICKET"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#save",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#day",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "MODEL TICKET"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#save",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#swap"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#route",
+          "expected": "Market \u2192 Dojo"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#save",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}
