@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "component": "festival-pennant",
+  "scenario": "Source-specific Festival Pennant native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "5 FLAGS"
+    },
+    {
+      "kind": "count",
+      "selector": "#pennants path",
+      "expected": 5
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "8"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 FLAGS"
+        },
+        {
+          "kind": "count",
+          "selector": "#pennants path",
+          "expected": 8
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#accent",
+        "value": "#304f79"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#pennants path:first-child",
+          "name": "fill",
+          "expected": "#304f79"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#pennants path:nth-child(2)",
+          "name": "fill",
+          "expected": "#d4b16e"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "3"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 FLAGS"
+        },
+        {
+          "kind": "count",
+          "selector": "#pennants path",
+          "expected": 3
+        }
+      ]
+    }
+  ]
+}
